@@ -1,8 +1,8 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-01",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-02",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-01",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-02",
   "models": [
     {
       "name": "Beam Contributor",
@@ -743,9 +743,9 @@
       "terminalBench2": 82.7,
       "terminalBench4": 31.2,
       "deepSwe": 54.4,
-      "inputCost": 0.09,
-      "outputCost": 0.18,
-      "cachedReadCost": 0.018,
+      "inputCost": 0.12,
+      "outputCost": 0.17,
+      "cachedReadCost": 0.024,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
     },
@@ -873,8 +873,8 @@
       "terminalBench2": 87.9,
       "terminalBench4": 14.1,
       "deepSwe": 62.7,
-      "inputCost": 0.81641,
-      "outputCost": 1.551,
+      "inputCost": 0.7843,
+      "outputCost": 1.5734,
       "cachedReadCost": 0.2,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
@@ -1042,7 +1042,7 @@
       "outputCost": 0.0,
       "cachedReadCost": 0,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "hfUrl": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
       "addedOn": "2026-11-15"
     },
     {
@@ -1316,7 +1316,7 @@
       "plan": "go",
       "deepSwe": 77.9,
       "alsoOnZen": true,
-      "goUsage": 30.0,
+      "goUsage": 15.0,
       "hfUrl": "https://benchlm.ai/models/gemini-4-argon"
     },
     {
@@ -1415,7 +1415,7 @@
     },
     {
       "name": "Gemini 4 Hydrogen",
-      "rank": 16,
+      "rank": 15,
       "benchRanks": {
         "bugHunt": 15,
         "frontierCode2": 10,
@@ -1746,8 +1746,8 @@
       "terminalBench2": 84.3,
       "terminalBench4": 37,
       "deepSwe": 63.4,
-      "inputCost": 0.0356,
-      "outputCost": 0.0815,
+      "inputCost": 0.15,
+      "outputCost": 0.5,
       "cachedReadCost": 0.03,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash"
@@ -2841,7 +2841,7 @@
       "outputCost": 1.2505,
       "cachedReadCost": 0.021,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/tencent/Hy4",
+      "hfUrl": "https://huggingface.co/tencent/Hy4-preview",
       "addedOn": "2026-11-15"
     },
     {
@@ -2864,9 +2864,38 @@
       "addedOn": "2026-12-01"
     },
     {
-      "name": "Hy4 flash Free",
-      "rank": null,
+      "name": "Hy4 flash",
+      "rank": 50,
+      "benchRanks": {
+        "terminalBench4": 53,
+        "deepSwe": 32
+      },
       "codingIndex": null,
+      "swePro": null,
+      "bugHunt": null,
+      "frontierCode2": null,
+      "terminalBench2": null,
+      "terminalBench4": 11.8,
+      "deepSwe": 64.6,
+      "params": null,
+      "context": "1M",
+      "inputCost": 0.07,
+      "outputCost": 0.281,
+      "cachedReadCost": 0.003,
+      "plan": "openrouter",
+      "hfUrl": "https://huggingface.co/tencent/Hy4-flash",
+      "addedOn": "2026-12-02"
+    },
+    {
+      "name": "Hy4 flash Free",
+      "rank": 50,
+      "benchRanks": {
+        "terminalBench4": 53,
+        "deepSwe": 32
+      },
+      "codingIndex": null,
+      "terminalBench4": 11.8,
+      "deepSwe": 64.6,
       "inputCost": 0,
       "outputCost": 0,
       "cachedReadCost": 0,
@@ -3306,7 +3335,7 @@
       "benchRanks": {
         "swePro": 8,
         "terminalBench2": 29,
-        "terminalBench4": 19,
+        "terminalBench4": 18,
         "deepSwe": 39
       },
       "codingIndex": null,
@@ -4082,7 +4111,7 @@
       "benchRanks": {
         "bugHunt": 18,
         "frontierCode2": 19,
-        "terminalBench4": 18,
+        "terminalBench4": 17,
         "deepSwe": 1
       },
       "codingIndex": null,
@@ -4106,7 +4135,7 @@
       "benchRanks": {
         "bugHunt": 18,
         "frontierCode2": 19,
-        "terminalBench4": 18,
+        "terminalBench4": 17,
         "deepSwe": 1
       },
       "codingIndex": null,
@@ -4548,13 +4577,13 @@
     },
     {
       "name": "Qwen4 Max",
-      "rank": 15,
+      "rank": 16,
       "benchRanks": {
-        "terminalBench4": 17,
+        "terminalBench4": 19,
         "deepSwe": 4
       },
       "codingIndex": null,
-      "terminalBench4": 48.5,
+      "terminalBench4": 45.2,
       "deepSwe": 75.7,
       "inputCost": 1.5,
       "outputCost": 4.5,
@@ -4568,9 +4597,9 @@
     },
     {
       "name": "Qwen4 Max",
-      "rank": 15,
+      "rank": 16,
       "benchRanks": {
-        "terminalBench4": 17,
+        "terminalBench4": 19,
         "deepSwe": 4
       },
       "codingIndex": null,
@@ -4578,7 +4607,7 @@
       "bugHunt": null,
       "frontierCode2": null,
       "terminalBench2": null,
-      "terminalBench4": 48.5,
+      "terminalBench4": 45.2,
       "deepSwe": 75.7,
       "params": null,
       "context": "1M",
@@ -4885,11 +4914,11 @@
       "addedOn": "2026-11-20"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-01",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-01",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-01",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-01",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-01",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-01",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-01"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-02",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-02",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-02",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-02",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-02",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-02",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-02"
 }

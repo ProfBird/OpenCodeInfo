@@ -684,6 +684,10 @@ OPENROUTER_DISPLAY = {
     "tencent/hy3": "Hy3",
     "tencent/hy4-preview": "Hy4 Preview",
     "tencent/hy4": "Hy4",
+    # Hy4 flash (2026-11-16): the paid OpenRouter tier. Its Go row is the free
+    # twin "Hy4 flash Free", which the page's canonicalModel() groups with it in
+    # Best Price per Model; BenchLM has no params or benchmark scores for it yet.
+    "tencent/hy4-flash": "Hy4 flash",
     "upstage/solar-pro4": "Solar Pro 4",
     "upstage/solar-mini4": "Solar Mini 4",
     "xiaomi/mimo-v2.5": "MiMo-V2.5",
@@ -744,6 +748,21 @@ OPENROUTER_PARAMS = {
     "z-ai/glm-5.2": "744B",
     "z-ai/glm-5.3": "744B",
     "z-ai/glm-5.3-flash": "320B",
+}
+
+# OpenRouter's own `hugging_face_id` is unusable for some ids, so its rows'
+# model link is pinned here:
+#  - tencent/Hy4 401s (Tencent publishes only the preview weights:
+#    tencent/Hy4-preview, tencent/Hy4-preview-FP8), so that row links to the
+#    same target KNOWN_URLS gives the Zen/Go Hy4 rows.
+#  - baidu/ERNIE-5.5-Flash-Preview 401s and has no public repo; the only
+#    published Baidu card, baidu/ERNIE-5.5-Flash-Base(-BF16), is the
+#    end-of-pre-training checkpoint "before any mid- or post-training", i.e. not
+#    this preview build, so the row falls back to its OpenRouter page rather
+#    than attribute the Base weights to it.
+OPENROUTER_HF_OVERRIDES = {
+    "tencent/hy4": "https://huggingface.co/tencent/Hy4-preview",
+    "baidu/ernie-5.5-flash-preview:free": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
 }
 
 # AA Coding Index for OpenRouter programming rows, from OpenRouter's benchmarks
@@ -869,7 +888,9 @@ def sync_openrouter(models, or_models, dry_run=False, today=None):
             "codingIndex": OPENROUTER_CODING_INDEX.get(oid),
         }
         hf = om.get("hugging_face_id")
-        new_url = f"https://huggingface.co/{hf}" if hf else f"https://openrouter.ai/{oid.split(':')[0]}"
+        new_url = OPENROUTER_HF_OVERRIDES.get(oid) or (
+            f"https://huggingface.co/{hf}" if hf else f"https://openrouter.ai/{oid.split(':')[0]}"
+        )
         row_data["hfUrl"] = new_url
         existing = by_name.get(normalize(name)) or by_name.get(normalize(name + " (OpenRouter)"))
         if existing is not None and existing.get("name") != name:
@@ -1404,6 +1425,7 @@ BENCH_INHERIT_FROM = {
     "DeepSeek V4 Flash Free": "DeepSeek V4 Flash",
     "MiMo-V2.5 Free": "MiMo-V2.5",
     "Hy3 Free": "Hy3",
+    "Hy4 flash Free": "Hy4 flash",
     "Ox Alpha Free": "GLM-5.3-Flash",
     "Laguna S 2.1 Free": "Laguna S 2.1",
     "Muse Spark 1.2 Contributor Free": "Muse Spark 1.2",
