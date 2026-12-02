@@ -14,6 +14,14 @@ Sources:
   Bug Hunt:      https://benchlm.ai/data/models.json       (per-model benchmarks.coding["bug-hunt-bench"],
                  with https://bughunt.productcompass.pm/data/benchmark.json filling models BenchLM lacks)
   FrontierCode 2.0: https://benchlm.ai/data/models.json    (per-model benchmarks.coding.frontierCode2)
+  Primary boards: BenchLM lags the boards it aggregates, so scores BenchLM has not
+                 imported are pinned in the override maps below from the boards
+                 themselves: Scale AI SWE-bench Pro public
+                 (labs.scale.com/leaderboard/swe_bench_pro_public), the official
+                 Terminal-Bench 2.0/2.1 and 4.0/4.1 leaderboards
+                 (www.tbench.ai, leaderboard-read API), Datacurve DeepSWE
+                 (deepswe.datacurve.ai), Cognition FrontierCode 2.0
+                 (cognition.com/frontiercode) and Artificial Analysis.
 
 Every model in models.json carries a "plan" field: "go" for models on the Go
 $10/mo plan, "zen" for Zen-only models. The web page lets you filter by plan.
@@ -319,6 +327,10 @@ BENCH_SLUG_OVERRIDES = {
     # OpenRouter :free rows (bare display name doesn't match the BenchLM model name)
     "MiniMax M3 Free": "minimax-m3",
     "Inkling Free": "inkling",
+    # Rows whose OpenRouter display name differs from BenchLM's by a hyphen or a
+    # "Free" suffix (BenchLM carries the base model's scores under its own name).
+    "ERNIE-5.5-Flash-Preview Free": "ernie-5-5-flash-preview",
+    "Particle-1 Free": "particle-1",
 }
 
 def normalize(name: str) -> str:
@@ -1369,12 +1381,27 @@ BUG_HUNT_FALLBACKS = {
     "DeepSeek V4 Flash": 14,   # Claude Code / OpenRouter, default
     "Grok 4.5": 17,            # Grok Build CLI (ACP), high
     "Muse Spark 1.2": 17,      # Claude Code / Meta API, xhigh
+    "GPT-6.1 Terra": 40.7,     # Codex CLI, max, mean of 3
+    # The Zen row spells the model with hyphens; the publisher and the Go/OpenRouter
+    # rows use spaces, so the alias has to be listed separately.
+    "MiMo-V2.6-Flash": 23.3,   # Claude Code / OpenRouter, default
 }
 
 # Hardcoded SWE-bench Pro scores not tracked by BenchLM, sourced from Scale AI's
 # standardized SWE-bench Pro public leaderboard (labs.scale.com/leaderboard/swe_bench_pro_public).
 SWE_PRO_OVERRIDES = {
     "Claude Haiku 4.5": 39.45,  # claude-4-5-haiku, ±3.55, Scale standardized public set
+    # Scale AI SWE-bench Pro public leaderboard, entries BenchLM has not imported
+    # (checked 2026-12-02; the board's "public" tab).
+    "Claude Sonnet 4.5": 43.6,   # claude-4-5-Sonnet, rank 7
+    "Claude Sonnet 4": 42.7,     # claude-4-Sonnet, rank 9 (N.A. row, kept for the record)
+    "GPT 5": 41.78,              # gpt-5-2025-08-07 (High), rank 10
+    "GPT 5.2 Codex": 41.04,      # gpt-5.2-codex, rank 11
+    "Gemini 3 Flash": 34.63,     # gemini-3-flash, rank 15 (N.A. row)
+    "Gemini 3.1 Pro": 46.1,      # gemini-3.1-pro (thinking), rank 5 (N.A. row)
+    # MiniMax's launch post (2026-02-12): SWE-bench Pro public set, Claude Code
+    # scaffolding with the default system prompt overridden, mean of 4 runs.
+    "MiniMax M2.5": 55.4,
     # Tencent self-reported in the official Hy3 repo (github.com/Tencent-Hunyuan/Hy3),
     # corroborated by ayautomate + codingfleet comparisons. No Scale standardized
     # entry exists for any Hy model, so this is a vendor-scaffold number — comparable
@@ -1389,10 +1416,10 @@ BENCH_VALUE_OVERRIDES = {
     # Its "SWE-bench Pro v2" 89.7 is a different benchmark from Scale's SWE-bench Pro,
     # so swePro stays null.
     "Flint 40B Free": {"terminalBench2": 54.9},
-    # Artificial Analysis / BenchLM lists an outlier aaTerminalBench4 score of 3.0%
-    # (failed agentic environment harness, 2/66 tasks resolved). Excluded until
-    # an accurate, representative evaluation is published.
-    "Beam Free": {"terminalBench4": None},
+    # Artificial Analysis' flawed Terminal-Bench 4.0 run (2/66 tasks resolved,
+    # 3.0%) is not used; the official 4.1 board's Beam 1.0 entry (mini-swe-agent,
+    # 6.36%) is the representative score and matches BenchLM.
+    "Beam Free": {"terminalBench4": 6.4, "frontierCode2": 3.4},  # FC2: max, Devin CLI
     # Terminal-Bench 4.0 evaluations from Vals AI / Artificial Analysis
     "Qwen3.8 Flash": {"terminalBench4": 25.3},
     "Qwen3.8 Max": {"terminalBench4": 38.9},
@@ -1416,6 +1443,41 @@ BENCH_VALUE_OVERRIDES = {
     "Claude Opus 4.8": {"deepSwe": 59.0},
     "GLM-5.2": {"deepSwe": 46.2},
     "Mistral Large 4": {"deepSwe": 61.7},
+    # Datacurve's own DeepSWE v1.1 board (https://deepswe.datacurve.ai, updated
+    # 2026-09-22) — models BenchLM has no DeepSWE row for. Best pass@1 per model.
+    "Claude Fable 5": {"deepSwe": 70},
+    "Gemini 3.5 Flash": {"deepSwe": 36},
+    "GPT 5.5": {"deepSwe": 67},
+    # Cognition's FrontierCode 2.0 board (https://cognition.com/frontiercode),
+    # which BenchLM mirrors but has not imported for these rows. Score is the
+    # mergeability aggregate at the model's headline effort.
+    "GLM-5.3": {"frontierCode2": 20.2},        # max, Devin CLI
+    "GLM-5.3-Flash": {"frontierCode2": 14.9},  # max, Devin CLI
+    # Official Terminal-Bench boards (https://www.tbench.ai; leaderboard-read API).
+    # BenchLM has no 2.x score for these rows; values are the best verified run per
+    # model (harness in parentheses), from the 2.0 board unless noted.
+    "Claude Haiku 4.5": {"terminalBench2": 29.83},   # Mini-SWE-Agent
+    "GPT 5": {"terminalBench2": 49.61},              # Codex CLI
+    "GPT 5 Codex": {"terminalBench2": 44.33},        # Codex CLI
+    "GPT 5 Nano": {"terminalBench2": 11.46},         # Codex CLI
+    "GPT 5.1": {"terminalBench2": 47.58},            # Terminus 2
+    "GPT 5.1 Codex": {"terminalBench2": 57.75},      # Crux
+    "GPT 5.1 Codex Max": {"terminalBench2": 60.45},  # Codex CLI
+    "GPT 5.1 Codex Mini": {"terminalBench2": 43.15}, # Crux
+    "GPT 5.2": {"terminalBench2": 62.92},            # Codex CLI
+    "Gemini 3 Flash": {"terminalBench2": 51.69},     # Terminus 2, 2.0 board
+    "Gemini 3.1 Pro": {"terminalBench2": 65.84},     # Gemini CLI, 2.1 board
+    # MiniMax launch post (2026-02-12): Terminal-Bench 2.0, Claude Code 2.0.64,
+    # mean of 4 runs. The official board carries only unverified user submissions
+    # for this model, so the vendor's run is the reference number.
+    "MiniMax M2.5": {"terminalBench2": 51.7},
+    # Artificial Analysis independent runs BenchLM did not import:
+    # Grok Build 0.1 (0616 snapshot) AA Coding Index 51.5 and AA Terminal-Bench 2.1 52.1.
+    "Grok Build 0.1": {"codingIndex": 51.5, "terminalBench2": 52.1},
+    # Solar Mini 4's only agentic coding run: AA's Terminal-Bench 4.0 1.0%
+    # (no official-board entry exists). Left in because the model is a 3B-active
+    # mini whose peers (Nemotron 3.5 Super VL 0.3) sit in the same range.
+    "Solar Mini 4": {"terminalBench4": 1.0},
 }
 
 # Free-tier variants publish no benchmark runs of their own; they serve the same
@@ -1435,6 +1497,13 @@ BENCH_INHERIT_FROM = {
     "MiniMax M3.1 Flash Free": "MiniMax M3.1 Flash",
     "Step 5 Preview Free": "Step 5 Preview",
     "LongCat 2.5 Preview Free": "LongCat 2.5 Free",
+    # Free Zen row of a model the Go/OpenRouter rows already carry.
+    "Qwen4 Max Free": "Qwen4 Max",
+    # Same weights, larger context / faster serving, no runs of its own:
+    # Beam Contributor is Beam Free at 1M context; GLM-5.3-FlashX is Z.ai's
+    # 200 tok/s serving variant of GLM-5.3-Flash (docs.z.ai/guides/vlm/glm-5.3-flash).
+    "Beam Contributor": "Beam Free",
+    "GLM 5.3 FlashX": "GLM-5.3-Flash",
 }
 
 def inherit_benchmarks(models, bench_items, dry_run=False):
