@@ -2705,6 +2705,30 @@
       "addedOn": "2026-11-18"
     },
     {
+      "name": "GPT-6.2 Astra",
+      "rank": 3,
+      "benchRanks": {
+        "bugHunt": 1,
+        "frontierCode2": 4,
+        "terminalBench4": 5
+      },
+      "codingIndex": null,
+      "swePro": null,
+      "bugHunt": 62.7,
+      "frontierCode2": 44.2,
+      "terminalBench2": null,
+      "terminalBench4": 62.1,
+      "deepSwe": null,
+      "params": null,
+      "context": "1.05M",
+      "inputCost": 8.0,
+      "outputCost": 40.0,
+      "cachedReadCost": 0.4,
+      "plan": "openrouter",
+      "hfUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
+      "addedOn": "2026-12-09"
+    },
+    {
       "name": "GPT-6.2 Sol",
       "rank": 7,
       "benchRanks": {
