@@ -405,11 +405,11 @@
   <table>
     <thead>
       <tr id="theadRow">
-        <th data-key="rank" title="Composite coding benchmark rank across all 7 benchmark suites via log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB">Rank</th>
+        <th data-key="rank" title="Composite coding benchmark rank across 6 benchmark suites (not the AA Coding Index, which is a composite itself) via log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB">Rank</th>
         <th data-key="name">Model Name</th>
         <th data-key="params">Params</th>
         <th data-key="context">Context</th>
-        <th data-key="codingIndex" style="display:none;"><a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener noreferrer">AA Coding<br>Index</a></th>
+        <th data-key="codingIndex" style="display:none;" title="Artificial Analysis Coding Index — a composite of other benchmarks, shown for reference and NOT counted in Rank"><a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener noreferrer">AA Coding<br>Index</a></th>
         <th data-key="swePro" title="SWE-bench Pro (Scale AI) — % resolved on contamination-resistant long-horizon coding tasks" style="display:none;"><a href="https://labs.scale.com/leaderboard/swe_bench_pro_public" target="_blank" rel="noopener noreferrer">SWE-bench<br>Pro</a></th>
         <th data-key="bugHunt" title="Bug Hunt Bench (Product Compass) — planted bugs found and fixed out of 105 in two production TypeScript repos, graded blind"><a href="https://bughunt.productcompass.pm/" target="_blank" rel="noopener noreferrer">Bug<br>Hunt</a></th>
         <th data-key="frontierCode2" title="FrontierCode 2.0 (Cognition) — mergeability score: would the maintainer merge this PR? weighted rubric of correctness, tests, scope, style and repo standards, %"><a href="https://cognition.com/frontiercode" target="_blank" rel="noopener noreferrer">Frontier<br>Code 2.0</a></th>
@@ -448,7 +448,7 @@
     </ul>
 
     <h2>What Rank measures</h2>
-    <p><strong>Rank</strong> is an objective composite calculated across 7 benchmark suites — <a href="https://www.tbench.ai/" target="_blank" rel="noopener noreferrer">Terminal-Bench 4 &amp; 2</a>, <a href="https://deepswe.datacurve.ai/" target="_blank" rel="noopener noreferrer">DeepSWE</a>, <a href="https://labs.scale.com/leaderboard/swe_bench_pro_public" target="_blank" rel="noopener noreferrer">SWE-bench Pro</a>, <a href="https://bughunt.productcompass.pm/" target="_blank" rel="noopener noreferrer">Bug Hunt</a>, <a href="https://cognition.com/frontiercode" target="_blank" rel="noopener noreferrer">FrontierCode 2.0</a> and the <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener noreferrer">AA Coding Index</a> — using a log-odds latent-skill model with 2-parameter Mean-Sigma cohort equating and conservative Bayesian lower-confidence-bound (LCB) weighting. A rank resting only on inferred scores carries a trailing “?”.</p>
+    <p><strong>Rank</strong> is an objective composite calculated across 6 benchmark suites — <a href="https://www.tbench.ai/" target="_blank" rel="noopener noreferrer">Terminal-Bench 4 &amp; 2</a>, <a href="https://deepswe.datacurve.ai/" target="_blank" rel="noopener noreferrer">DeepSWE</a>, <a href="https://labs.scale.com/leaderboard/swe_bench_pro_public" target="_blank" rel="noopener noreferrer">SWE-bench Pro</a>, <a href="https://bughunt.productcompass.pm/" target="_blank" rel="noopener noreferrer">Bug Hunt</a> and <a href="https://cognition.com/frontiercode" target="_blank" rel="noopener noreferrer">FrontierCode 2.0</a> — using a log-odds latent-skill model with 2-parameter Mean-Sigma cohort equating and conservative Bayesian lower-confidence-bound (LCB) weighting. The AA Coding Index column is shown for reference only: it is a composite of other benchmarks, so it is not counted in Rank. A rank resting only on inferred scores carries a trailing “?”.</p>
   </div>
 
   <p class="notes-link"><a href="notes.html">Benchmark methods, data notes &amp; stealth-model details&nbsp;&rarr;</a></p>

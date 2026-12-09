@@ -1807,17 +1807,24 @@ def apply_na_flags(models, md, mdgo, catalog_ids=(), zen_ids=(), go_ids=(),
 
 # Benchmark weights for ranking: higher weight for modern/rigorous suites,
 # lower weight for older/saturated suites (which serve primarily as anchors).
+# The AA Coding Index is deliberately NOT here: it is itself a composite of other
+# benchmarks (Artificial Analysis' current Coding Agent Index averages
+# FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA; the older one used
+# Terminal-Bench Hard + SciCode), so ranking on it would count Terminal-Bench and
+# FrontierCode twice. It stays a display column, filter and per-benchmark rank.
 BENCH_WEIGHTS = {
     "terminalBench4": 1.5,  # Modern uncontaminated agentic terminal benchmark
     "deepSwe":        1.5,  # Contamination-free long-horizon repo benchmark
     "swePro":         1.0,  # Standard reference coding benchmark
-    "codingIndex":    1.0,  # Standard reference coding index
     "bugHunt":        1.0,  # 2026 blind-graded real-bug repair (single publisher, TS-only)
     "frontierCode2":  0.5,  # Mergeability (maintainer-merge rubric); sparse + harness varies by row
     "terminalBench2": 0.5,  # Legacy early-2026 suite, largely saturated
 }
 
 BENCH_FIELDS = ("codingIndex", "swePro", "bugHunt", "frontierCode2", "terminalBench2", "terminalBench4", "deepSwe")
+# Suites that feed the composite rank: every displayed benchmark except the AA
+# Coding Index (a composite of benchmarks, see above).
+RANK_FIELDS = tuple(f for f in BENCH_FIELDS if f != "codingIndex")
 
 
 def _parse_bench_score(v):
@@ -1939,7 +1946,7 @@ def compute_model_ranks(models, dry_run=False):
     2. Log-Odds Transformation: Raw percentage scores p in (0, 100) are mapped to
        log-odds l = ln(p / (100 - p)) (Item Response Theory logistic link, clamped
        to [0.5, 99.5]%), eliminating ceiling compression on saturated suites
-       (e.g. Terminal-Bench 2, AA Coding Index) and floor skew. Bug Hunt stores
+       (e.g. Terminal-Bench 2) and floor skew. Bug Hunt stores
        planted bugs fixed out of 105 (a count, not a percentage) and is converted
        to p = fixed / 105 * 100 first.
     3. 2-Parameter Mean-Sigma Anchored Equating: Cutting-edge suites (Terminal-Bench 4,
@@ -1953,7 +1960,7 @@ def compute_model_ranks(models, dry_run=False):
        that suite rather than from a raw, unequated log-odds scale.
     4. Suite Weights & Conservative Bayesian Skill (Lower Confidence Bound):
        Suites are weighted by rigor and recency (Terminal-Bench 4: 1.5x, DeepSWE: 1.5x,
-       SWE-bench Pro: 1.0x, AA Coding Index: 1.0x, Bug Hunt: 1.0x, FrontierCode 2.0: 0.5x,
+       SWE-bench Pro: 1.0x, Bug Hunt: 1.0x, FrontierCode 2.0: 0.5x,
        Terminal-Bench 2: 0.5x). FrontierCode 2.0 is down-weighted because it covers a sparse
        cohort (28 rows) and its per-model runs use different agent harnesses.
        Each model's rating uses TrueSkill-style conservative posterior skill
@@ -1968,7 +1975,7 @@ def compute_model_ranks(models, dry_run=False):
        OpenRouter builds) are scored from their own benchmarks against the canonical scale
        and clamped to 1..K; models with no benchmark scores receive None.
     """
-    bench_fields = BENCH_FIELDS
+    bench_fields = RANK_FIELDS
     LAMBDA_PRIOR = 0.35
     KAPPA_LCB = 0.75
     # Bug Hunt reports planted bugs fixed out of 105; every other suite is a %.
