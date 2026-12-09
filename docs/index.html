@@ -316,7 +316,7 @@
             <div class="filter-section">
               <p class="filter-section-title">Plan &amp; Availability</p>
               <div style="display:flex; flex-direction:column; gap:0.65rem;">
-                <label style="flex-direction:row; justify-content:space-between;">Plan <select id="planFilter"><option value="best" selected title="One row per model: the cheapest by output price, plus its free tier where it has one">Best Price per Model</option><option value="all">All Models</option><option value="new">New Models</option><option value="zen">Zen Models</option><option value="go">Go Plan Models</option><option value="openrouter">OpenRouter Models</option><option value="free">Free Models</option></select></label>
+                <label style="flex-direction:row; justify-content:space-between;">Plan <select id="planFilter"><option value="best" selected title="One row per model: the cheapest by output price, plus its free tier where it has one">Best Price per Model</option><option value="all" title="Every row, no plan filter">No Filter</option><option value="new">New Models</option><option value="zen">Zen Models</option><option value="go">Go Plan Models</option><option value="openrouter">OpenRouter Models</option><option value="free">Free Models</option></select></label>
                 <label class="avail-check" title="Show models marked (N.A.) — no longer selectable in OpenCode's model picker" style="flex-direction:row !important; align-items:center !important;"><input type="checkbox" id="deprecatedFilter"> Show deprecated models</label>
               </div>
             </div>
@@ -665,18 +665,31 @@ function updateColsBadge() {
   const badge = document.getElementById('colsBadge');
   if (badge) badge.textContent = `${visible}/${selectable.length}`;
 }
+// Blue bubble on the Filters button: the initials of each active filter, so the
+// button says WHICH filters are on (hover for the full names). Hidden when none
+// is. "Best Price per Model" is the default view and "No Filter" means no plan
+// filter, so neither shows up.
+const PLAN_INITIALS = {
+  new:        ['NM', 'New Models'],
+  zen:        ['ZM', 'Zen Models'],
+  go:         ['GP', 'Go Plan Models'],
+  openrouter: ['OR', 'OpenRouter Models'],
+  free:       ['FM', 'Free Models']
+};
 function updateFilterBadge() {
   const { plan, showDeprecated, maxOut, minGoUsage, minRank, minAA } = getFilters();
-  let n = 0;
-  if (plan !== 'best') n++;  // 'best' is the default view, so it is not a filter
-
-  if (showDeprecated) n++;
-  if (minRank !== null) n++;
-  if (minAA !== null) n++;
-  if (maxOut !== null) n++;
-  if (minGoUsage !== null) n++;
+  const active = [];
+  if (PLAN_INITIALS[plan]) active.push(PLAN_INITIALS[plan]);
+  if (showDeprecated) active.push(['SD', 'Show deprecated models']);
+  if (minRank !== null) active.push(['MR', 'Min ranking']);
+  if (minAA !== null) active.push(['AA', 'Min AA CI']);
+  if (maxOut !== null) active.push(['MO', 'Max output price']);
+  if (minGoUsage !== null) active.push(['GU', 'Min Go usage']);
   const badge = document.getElementById('filterBadge');
-  if (badge) { badge.textContent = n; badge.hidden = n === 0; }
+  if (!badge) return;
+  badge.textContent = active.map(a => a[0]).join(' ');
+  badge.title = active.length ? 'Active filters: ' + active.map(a => a[1]).join(', ') : '';
+  badge.hidden = active.length === 0;
 }
 
 function getFilters() {
