@@ -11,6 +11,9 @@ Static site + refresh script for OpenCode Zen model pricing, composite ranking, 
 - Ranks only, no network:    `python3 update_zen_prices.py --ranks-only --output docs/models.json`   (recomputes the combined + per-benchmark ranks from the file as it stands; add `--dry-run` to preview)
 - Validate data file:        `python3 -m json.tool docs/models.json`
 
+## Workflow
+- Always `git pull` (or `git fetch` and check `git status`) BEFORE changing any code or data. The daily workflow commits `docs/models.json` and `docs/index.html` to main every day at 03:00 UTC, so a local checkout goes stale fast; a push made on stale data is rejected and the regenerated data files conflict. If it already happened, reset the data files to the remote's version and rerun the update script rather than merging `models.json` by hand.
+
 ## Files
 - `docs/index.html`          — the main page (intro, filters, table, how-to-read guide)
 - `docs/notes.html`          — second page: benchmark methods, data notes and the stealth-model write-ups, linked from the foot of index.html
