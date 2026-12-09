@@ -324,10 +324,7 @@
               <p class="filter-section-title">Benchmarks</p>
               <div class="filter-grid">
                 <label title="Show only models ranked this high or better, e.g. 20 shows ranks 1-20; unranked models are hidden"><span>Min<br>ranking</span> <input id="filterMinRank" type="number" min="1" step="1" placeholder="e.g. top 20"></label>
-                <label><span>Min Bug<br>Hunt</span> <input id="filterMinBugHunt" type="number" min="0" max="105" step="0.1" placeholder="e.g. 25"></label>
-                <label><span>Min Frontier<br>Code 2.0</span> <input id="filterMinFrontierCode" type="number" min="0" max="100" step="0.1" placeholder="e.g. 30"></label>
-                <label><span>Min Terminal-<br>Bench 4</span> <input id="filterMinTerminal4" type="number" min="0" max="100" step="0.1" placeholder="e.g. 50"></label>
-                <label><span>Min DeepSWE</span> <input id="filterMinDeepSwe" type="number" min="0" max="100" step="0.1" placeholder="e.g. 55"></label>
+                <label title="Artificial Analysis Coding Index"><span>Min<br>AA CI</span> <input id="filterMinAA" type="number" min="0" max="100" step="0.1" placeholder="e.g. 60"></label>
               </div>
             </div>
             <div class="filter-section">
@@ -489,7 +486,7 @@ const COLUMNS = [
   { key: 'goUsage',         label: 'Go Limits ($)',      shortLabel: 'Go Limits',        hint: 'Go limits',     defaultDir: -1, defaultVisible: false },
 ];
 const FILTER_INPUT_IDS = [
-  'filterMinRank', 'filterMinBugHunt', 'filterMinFrontierCode', 'filterMinTerminal4', 'filterMinDeepSwe',
+  'filterMinRank', 'filterMinAA',
   'filterMaxOutput', 'filterMinGoUsage'
 ];
 const colVisibility = {};
@@ -668,16 +665,13 @@ function updateColsBadge() {
   if (badge) badge.textContent = `${visible}/${selectable.length}`;
 }
 function updateFilterBadge() {
-  const { plan, showDeprecated, maxOut, minGoUsage, minRank, minBugHunt, minFrontierCode, minTerminal4, minDeepSwe } = getFilters();
+  const { plan, showDeprecated, maxOut, minGoUsage, minRank, minAA } = getFilters();
   let n = 0;
   if (plan !== 'best') n++;  // 'best' is the default view, so it is not a filter
 
   if (showDeprecated) n++;
   if (minRank !== null) n++;
-  if (minBugHunt !== null) n++;
-  if (minFrontierCode !== null) n++;
-  if (minTerminal4 !== null) n++;
-  if (minDeepSwe !== null) n++;
+  if (minAA !== null) n++;
   if (maxOut !== null) n++;
   if (minGoUsage !== null) n++;
   const badge = document.getElementById('filterBadge');
@@ -690,27 +684,18 @@ function getFilters() {
   const maxOutEl = document.getElementById('filterMaxOutput');
   const minGoUsageEl = document.getElementById('filterMinGoUsage');
   const minRankEl = document.getElementById('filterMinRank');
-  const minBugHuntEl = document.getElementById('filterMinBugHunt');
-  const minFrontierCodeEl = document.getElementById('filterMinFrontierCode');
-  const minTerminal4El = document.getElementById('filterMinTerminal4');
-  const minDeepSweEl = document.getElementById('filterMinDeepSwe');
+  const minAAEl = document.getElementById('filterMinAA');
   const maxOut = maxOutEl && maxOutEl.value !== '' ? parseFloat(maxOutEl.value) : null;
   const minGoUsage = minGoUsageEl && minGoUsageEl.value !== '' ? parseFloat(minGoUsageEl.value) : null;
+  const minAA = minAAEl && minAAEl.value !== '' ? parseFloat(minAAEl.value) : null;
   const minRank = minRankEl && minRankEl.value !== '' ? parseFloat(minRankEl.value) : null;
-  const minBugHunt = minBugHuntEl && minBugHuntEl.value !== '' ? parseFloat(minBugHuntEl.value) : null;
-  const minFrontierCode = minFrontierCodeEl && minFrontierCodeEl.value !== '' ? parseFloat(minFrontierCodeEl.value) : null;
-  const minTerminal4 = minTerminal4El && minTerminal4El.value !== '' ? parseFloat(minTerminal4El.value) : null;
-  const minDeepSwe = minDeepSweEl && minDeepSweEl.value !== '' ? parseFloat(minDeepSweEl.value) : null;
   return {
     plan: planEl ? planEl.value : 'all',
     showDeprecated: deprEl ? deprEl.checked : false,
     maxOut: Number.isFinite(maxOut) ? maxOut : null,
     minGoUsage: Number.isFinite(minGoUsage) ? minGoUsage : null,
     minRank: Number.isFinite(minRank) ? minRank : null,
-    minBugHunt: Number.isFinite(minBugHunt) ? minBugHunt : null,
-    minFrontierCode: Number.isFinite(minFrontierCode) ? minFrontierCode : null,
-    minTerminal4: Number.isFinite(minTerminal4) ? minTerminal4 : null,
-    minDeepSwe: Number.isFinite(minDeepSwe) ? minDeepSwe : null
+    minAA: Number.isFinite(minAA) ? minAA : null
   };
 }
 
@@ -798,7 +783,7 @@ function scrollToFirstHit() {
 function render() {
   updateFilterBadge();
   applyColumnVisibility();
-  const { plan, showDeprecated, maxOut, minGoUsage, minRank, minBugHunt, minFrontierCode, minTerminal4, minDeepSwe } = getFilters();
+  const { plan, showDeprecated, maxOut, minGoUsage, minRank, minAA } = getFilters();
   const filtered = models.filter(m => {
     if (plan === 'go' && m.plan !== 'go') return false;
     if (plan === 'zen' && !(m.plan === 'zen' || m.alsoOnZen)) return false;
@@ -818,21 +803,9 @@ function render() {
       const v = benchNum(m.rank);  // '89?' parses as 89, like the sort
       if (v === null || v > minRank) return false;
     }
-    if (minBugHunt !== null) {
-      const v = benchNum(m.bugHunt);
-      if (v === null || v < minBugHunt) return false;
-    }
-    if (minFrontierCode !== null) {
-      const v = benchNum(m.frontierCode2);
-      if (v === null || v < minFrontierCode) return false;
-    }
-    if (minTerminal4 !== null) {
-      const v = benchNum(m.terminalBench4);
-      if (v === null || v < minTerminal4) return false;
-    }
-    if (minDeepSwe !== null) {
-      const v = benchNum(m.deepSwe);
-      if (v === null || v < minDeepSwe) return false;
+    if (minAA !== null) {
+      const v = benchNum(m.codingIndex);
+      if (v === null || v < minAA) return false;
     }
     return true;
   });

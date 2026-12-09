@@ -325,6 +325,8 @@ BENCH_SLUG_OVERRIDES = {
     "LongCat 2.5 Free": "longcat-2-5",
     "Ling 3.1 Flash Free": "ling-3-1-flash",
     "Muse Ember 1.0": "muse-ember",
+    # BenchLM files Amazon's model as "amazon-ergo", without the version.
+    "Amazon Ergo 1.0": "amazon-ergo",
     # OpenRouter :free rows (bare display name doesn't match the BenchLM model name)
     "MiniMax M3 Free": "minimax-m3",
     "Inkling Free": "inkling",
@@ -1389,6 +1391,7 @@ BUG_HUNT_FALLBACKS = {
     "DeepSeek V4 Flash": 14,   # Claude Code / OpenRouter, default
     "Grok 4.5": 17,            # Grok Build CLI (ACP), high
     "Muse Spark 1.2": 17,      # Claude Code / Meta API, xhigh
+    "Muse Ember 1.1": 34.8,    # Muse Code / Meta API, max effort, mean of 5 (BenchLM has no scores yet)
     "GPT-6.1 Terra": 40.7,     # Codex CLI, max, mean of 3
     # The Zen row spells the model with hyphens; the publisher and the Go/OpenRouter
     # rows use spaces, so the alias has to be listed separately.
