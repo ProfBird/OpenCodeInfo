@@ -388,6 +388,7 @@
       </label>
       <button id="reset">Reset</button>
       <input type="search" id="nameSearch" placeholder="Search model name" aria-label="Search models by name" autocomplete="off" spellcheck="false">
+      <label class="avail-check" title="Hide every row that the name search does not match" style="flex-direction:row; align-items:center;"><input type="checkbox" id="hideOthers"> Hide others</label>
       <span id="searchStatus" role="status" aria-live="polite"></span>
     </div>
   </div>
@@ -757,6 +758,7 @@ function collapseToBestPrice(rows) {
 // Name search: case-insensitive partial match; also ignores spaces/punctuation
 // so "glm 5.3" finds "GLM-5.3". Searches every model, not just the rows on show.
 let searchTerm = '';
+let hideOthers = false;  // checkbox next to the search box: drop rows the search does not match
 let searchScrollPending = false;
 const squish = s => String(s).toLowerCase().replace(/[^a-z0-9.]+/g, '');
 function nameMatches(m) {
@@ -828,13 +830,15 @@ function render() {
     }
     return 0;
   });
+  const hidingOthers = hideOthers && !!searchTerm;  // needs a search term, or it would hide every row
+  const rows = hidingOthers ? sorted.filter(nameMatches) : sorted;
   const visibleCount = COLUMNS.filter(c => colVisibility[c.key]).length;
-  if (!sorted.length) {
-    tbody.innerHTML = `<tr><td colspan="${visibleCount}" class="na">No models match filters.</td></tr>`;
+  if (!rows.length) {
+    tbody.innerHTML = `<tr><td colspan="${visibleCount}" class="na">${hidingOthers ? 'No models on show match the search.' : 'No models match filters.'}</td></tr>`;
     updateSearchStatus(0);
     return;
   }
-  tbody.innerHTML = sorted.map(m => {
+  tbody.innerHTML = rows.map(m => {
     const key = cardKey(m);
     const isOpen = expandedCards.has(key);
     const zenBadge = m.plan === 'zen' ? ' (Zen)' : '';
@@ -873,7 +877,7 @@ function render() {
     const cls = [isOpen ? 'expanded' : '', nameMatches(m) ? 'search-hit' : ''].filter(Boolean).join(' ');
     return `<tr data-card-key="${escapeHtml(key)}"${cls ? ` class="${cls}"` : ''}>${cells.join('')}</tr>`;
   }).join('');
-  updateSearchStatus(sorted.filter(nameMatches).length);
+  updateSearchStatus(rows.filter(nameMatches).length);
   scrollToFirstHit();
 }
 
@@ -1044,6 +1048,7 @@ nameSearchEl.addEventListener('input', () => {
   searchScrollPending = !!searchTerm;
   render();
 });
+document.getElementById('hideOthers').addEventListener('change', e => { hideOthers = e.target.checked; render(); });
 nameSearchEl.addEventListener('keydown', e => {
   if (e.key === 'Escape') { nameSearchEl.value = ''; searchTerm = ''; render(); }
   else if (e.key === 'Enter') { searchScrollPending = true; scrollToFirstHit(); }
@@ -1062,6 +1067,7 @@ document.getElementById('reset').addEventListener('click', () => {
   setSort('rank', 1);
   secondarySort = null; // reset clears the tiebreaker too (after setSort re-chains)
   nameSearchEl.value = ''; searchTerm = '';
+  hideOthers = false; document.getElementById('hideOthers').checked = false;
   render();
   updateArrows();
 });
