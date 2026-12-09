@@ -144,6 +144,7 @@ KNOWN_URLS = {
     "glm-5.3-flash-free": "https://huggingface.co/zai-org/GLM-5.3-Flash",
     "deepseek-v4.1-flash": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     "deepseek-v4.1-flash-free": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "deepseek-v4.1-flash-ultra-fast": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     # Xiaomi publishes the Flash weights only as -RL / -MOPD repos (no plain MiMo-V2.6-Flash repo)
     "mimo-v2.6-flash-free": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
     "nemotron-3.5-super-vl-free": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
@@ -586,6 +587,7 @@ PARAM_OVERRIDES = {
     # they count, not by disagreeing — this column is total parameters.
     "deepseek-v4.1-flash": "763B",
     "deepseek-v4.1-flash-free": "763B",
+    "deepseek-v4.1-flash-ultra-fast": "763B",
     "mimo-v2.6-flash-free": "309B",  # 309B total / 15B active MoE (Xiaomi; HF safetensors 310.8B incl. MTP layers)
     "flint-40b-free": "40B",  # RecursiveSI/flint card: 39.8B total / ~2.5B active
     "beam-free": "501B",  # Reflection Beam 1.0 501B-A23B
@@ -1504,6 +1506,9 @@ BENCH_INHERIT_FROM = {
     # 200 tok/s serving variant of GLM-5.3-Flash (docs.z.ai/guides/vlm/glm-5.3-flash).
     "Beam Contributor": "Beam Free",
     "GLM 5.3 FlashX": "GLM-5.3-Flash",
+    # Zen's 10x-priced faster tier of the 1017 build (same weights, same canonical
+    # model in models.dev); no runs of its own.
+    "DeepSeek V4.1 Flash Ultra Fast": "DeepSeek V4.1 Flash 1017",
 }
 
 def inherit_benchmarks(models, bench_items, dry_run=False):
