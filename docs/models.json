@@ -12,9 +12,28 @@
       "outputCost": 3.3,
       "cachedReadCost": 0.033,
       "context": "1M",
-      "params": null,
+      "params": "1.1T",
       "plan": "zen",
       "addedOn": "2026-12-08"
+    },
+    {
+      "name": "Amazon Ergo 1.0",
+      "rank": null,
+      "codingIndex": null,
+      "swePro": null,
+      "bugHunt": null,
+      "frontierCode2": null,
+      "terminalBench2": null,
+      "terminalBench4": null,
+      "deepSwe": null,
+      "params": "1.1T",
+      "context": "1M",
+      "inputCost": 1.0,
+      "outputCost": 3.0,
+      "cachedReadCost": 0.03,
+      "plan": "openrouter",
+      "hfUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "addedOn": "2026-12-09"
     },
     {
       "name": "Beam Contributor",
@@ -1531,6 +1550,30 @@
       "addedOn": "2026-11-19"
     },
     {
+      "name": "Gemini 4 Neon",
+      "rank": 4,
+      "benchRanks": {
+        "bugHunt": 2,
+        "frontierCode2": 3,
+        "terminalBench4": 7
+      },
+      "codingIndex": null,
+      "swePro": null,
+      "bugHunt": 60.4,
+      "frontierCode2": 46.2,
+      "terminalBench2": null,
+      "terminalBench4": 61.2,
+      "deepSwe": null,
+      "params": null,
+      "context": "1M",
+      "inputCost": 3.0,
+      "outputCost": 15.0,
+      "cachedReadCost": 0.15,
+      "plan": "openrouter",
+      "hfUrl": "https://openrouter.ai/google/gemini-4-neon",
+      "addedOn": "2026-12-09"
+    },
+    {
       "name": "Gemini Decision 1",
       "rank": null,
       "codingIndex": null,
@@ -1889,6 +1932,28 @@
       "plan": "go",
       "goUsage": 15.0,
       "addedOn": "2026-12-04"
+    },
+    {
+      "name": "GLM-5.4",
+      "rank": 37,
+      "benchRanks": {
+        "terminalBench4": 23
+      },
+      "codingIndex": null,
+      "swePro": null,
+      "bugHunt": null,
+      "frontierCode2": null,
+      "terminalBench2": null,
+      "terminalBench4": 44.2,
+      "deepSwe": null,
+      "params": null,
+      "context": "1M",
+      "inputCost": 1.4,
+      "outputCost": 4.4,
+      "cachedReadCost": 0.26,
+      "plan": "openrouter",
+      "hfUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "addedOn": "2026-12-09"
     },
     {
       "name": "GPT 5",
@@ -2645,6 +2710,30 @@
       "params": null,
       "plan": "zen",
       "addedOn": "2026-11-18"
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "rank": 7,
+      "benchRanks": {
+        "bugHunt": 5,
+        "frontierCode2": 6,
+        "terminalBench4": 6
+      },
+      "codingIndex": null,
+      "swePro": null,
+      "bugHunt": 54.7,
+      "frontierCode2": 43.8,
+      "terminalBench2": null,
+      "terminalBench4": 61.5,
+      "deepSwe": null,
+      "params": null,
+      "context": "1.05M",
+      "inputCost": 2.0,
+      "outputCost": 10.0,
+      "cachedReadCost": 0.1,
+      "plan": "openrouter",
+      "hfUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
+      "addedOn": "2026-12-09"
     },
     {
       "name": "Grok 4.5",

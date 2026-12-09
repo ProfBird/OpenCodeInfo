@@ -588,6 +588,7 @@ PARAM_OVERRIDES = {
     "deepseek-v4.1-flash": "763B",
     "deepseek-v4.1-flash-free": "763B",
     "deepseek-v4.1-flash-ultra-fast": "763B",
+    "amazon-ergo-1.0": "1.1T",  # matches its OpenRouter twin
     "mimo-v2.6-flash-free": "309B",  # 309B total / 15B active MoE (Xiaomi; HF safetensors 310.8B incl. MTP layers)
     "flint-40b-free": "40B",  # RecursiveSI/flint card: 39.8B total / ~2.5B active
     "beam-free": "501B",  # Reflection Beam 1.0 501B-A23B
@@ -665,6 +666,7 @@ OPENROUTER_DISPLAY = {
     "google/gemini-3.8-flash": "Gemini 3.8 Flash",
     "google/gemini-4-argon": "Gemini 4 Argon",
     "google/gemini-4-carbon": "Gemini 4 Carbon",
+    "google/gemini-4-neon": "Gemini 4 Neon",
     "meta/muse-spark-1.2-contributor": "Muse Spark 1.2 Contributor",
     "meta/muse-ember": "Muse Ember",
     "meta/muse-spark-1.3-contributor": "Muse Spark 1.3 Contributor",
@@ -686,6 +688,7 @@ OPENROUTER_DISPLAY = {
     "openai/gpt-6-luna": "GPT-6 Luna",
     "openai/gpt-6.1-sol": "GPT-6.1 Sol",
     "openai/gpt-6.1-terra": "GPT-6.1 Terra",
+    "openai/gpt-6.2-sol": "GPT-6.2 Sol",
     "poolside/laguna-s-2.1:free": "Laguna S 2.1 Free",
     "qwen/qwen3.7-flash": "Qwen3.7 Flash",
     "qwen/qwen3.8-27b": "Qwen3.8 27B",
@@ -714,6 +717,8 @@ OPENROUTER_DISPLAY = {
     "z-ai/glm-5.3": "GLM-5.3",
     "z-ai/glm-5.3-flash": "GLM-5.3-Flash",
     "z-ai/glm-5.3-flashx": "GLM 5.3 FlashX",
+    "z-ai/glm-5.4": "GLM-5.4",
+    "amazon/ergo-1.0": "Amazon Ergo 1.0",
     "baidu/ernie-5.5-flash-preview:free": "ERNIE-5.5-Flash-Preview Free",
     "particle-ai/particle-1:free": "Particle-1 Free",
     "stepfun/step-5-preview": "Step 5 Preview",
@@ -762,6 +767,7 @@ OPENROUTER_PARAMS = {
     "z-ai/glm-5.2": "744B",
     "z-ai/glm-5.3": "744B",
     "z-ai/glm-5.3-flash": "320B",
+    "amazon/ergo-1.0": "1.1T",  # 1.1T total / 55B active, per OpenRouter
 }
 
 # OpenRouter's own `hugging_face_id` is unusable for some ids, so its rows'
