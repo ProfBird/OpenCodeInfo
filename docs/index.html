@@ -148,6 +148,10 @@
 
   /* Popover toolbar */
   .toolbar-actions { gap: 0.6rem; }
+  /* Thin outlines group the controls that act on each other: view controls
+     (Filters, choose columns, Reset) and the name search (search, Hide others). */
+  .ctl-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem;
+    padding: 0.4rem 0.6rem; border: 1px solid rgba(128,128,128,0.5); border-radius: 8px; }
   .popover-wrap { position: relative; }
   .popover-btn {
     display: inline-flex; align-items: center; gap: 0.45rem;
@@ -301,6 +305,7 @@
 
   <div class="toolbar">
     <div class="toolbar-row toolbar-actions">
+     <div class="ctl-group" id="viewControls">
       <div class="popover-wrap" id="filterWrap">
         <button type="button" class="popover-btn" id="filterBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="filterPopover">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg>
@@ -387,8 +392,11 @@
         </select>
       </label>
       <button id="reset">Reset</button>
+     </div>
+     <div class="ctl-group" id="searchControls">
       <input type="search" id="nameSearch" placeholder="Search model name" aria-label="Search models by name" autocomplete="off" spellcheck="false">
       <label class="avail-check" title="Hide every row that the name search does not match" style="flex-direction:row; align-items:center;"><input type="checkbox" id="hideOthers"> Hide others</label>
+     </div>
       <span id="searchStatus" role="status" aria-live="polite"></span>
     </div>
   </div>
@@ -667,9 +675,10 @@ function updateColsBadge() {
 }
 // Blue bubble on the Filters button: the initials of each active filter, so the
 // button says WHICH filters are on (hover for the full names). Hidden when none
-// is. "Best Price per Model" is the default view and "No Filter" means no plan
-// filter, so neither shows up.
+// is. "No Filter" means no plan filter, so it shows nothing; the default Best
+// Price per Model shows BP.
 const PLAN_INITIALS = {
+  best:       ['BP', 'Best Price per Model'],
   new:        ['NM', 'New Models'],
   zen:        ['ZM', 'Zen Models'],
   go:         ['GP', 'Go Plan Models'],
