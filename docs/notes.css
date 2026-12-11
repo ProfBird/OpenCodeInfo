@@ -11,6 +11,8 @@
     line-height: 1.55;
   }
   h1 { font-size: 1.35rem; margin-bottom: 0.35rem; }
+  .site-header { margin: 0 0 0.6rem; }
+  .site-header img { display: block; width: 100%; max-width: 560px; height: auto; }
   .lede { color: #555; font-size: 0.85rem; margin: 0 0 0.75rem; }
   .backlink { font-size: 0.85rem; margin: 0 0 1.25rem; }
   a { color: #60a5fa; text-decoration: none; }
