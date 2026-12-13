@@ -1,8 +1,8 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-12",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-13",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-12",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-13",
   "models": [
     {
       "name": "Amazon Ergo 1.0",
@@ -1550,7 +1550,6 @@
       "context": "1M",
       "params": null,
       "plan": "zen",
-      "addedOn": "2026-11-13",
       "hfUrl": "https://benchlm.ai/models/gemini-4-hydrogen"
     },
     {
@@ -1790,9 +1789,9 @@
       "swePro": 62.1,
       "terminalBench2": 81,
       "deepSwe": 46.2,
-      "inputCost": 0.007,
-      "outputCost": 5.8,
-      "cachedReadCost": 0.006,
+      "inputCost": 0.62,
+      "outputCost": 2.42,
+      "cachedReadCost": 0.14,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/zai-org/GLM-5.2"
     },
@@ -2388,9 +2387,9 @@
       "terminalBench2": 91.9,
       "terminalBench4": 38.5,
       "deepSwe": 72.7,
-      "inputCost": 5.0,
-      "outputCost": 30.0,
-      "cachedReadCost": 0.5,
+      "inputCost": 5.5,
+      "outputCost": 33.0,
+      "cachedReadCost": 0.55,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/openai/gpt-5.6-sol"
     },
@@ -3603,6 +3602,20 @@
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
       "addedOn": "2026-11-15"
+    },
+    {
+      "name": "Kokoro 82m",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-13",
+      "addedOn": "2026-12-13"
     },
     {
       "name": "Laguna S 2.1 Free",
@@ -4832,9 +4845,9 @@
       "terminalBench2": 73,
       "terminalBench4": 5.6,
       "deepSwe": 42.2,
-      "inputCost": 0.06,
-      "outputCost": 1.96,
-      "cachedReadCost": 0.059,
+      "inputCost": 0.04,
+      "outputCost": 1.35,
+      "cachedReadCost": 0.018,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
     },
@@ -5115,6 +5128,20 @@
       "cachedReadCost": 0.03,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/upstage/solar-pro4"
+    },
+    {
+      "name": "Sonic 3",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-13",
+      "addedOn": "2026-12-13"
     },
     {
       "name": "Space Bunny",
@@ -5403,11 +5430,11 @@
       "addedOn": "2026-11-20"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-12",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-12",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-12",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-12",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-12",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-12",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-12"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-13",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-13",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-13"
 }
