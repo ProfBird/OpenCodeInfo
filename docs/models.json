@@ -1,8 +1,8 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-13",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-14",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-13",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-14",
   "models": [
     {
       "name": "Amazon Ergo 1.0",
@@ -940,9 +940,9 @@
       "terminalBench2": 87.9,
       "terminalBench4": 14.1,
       "deepSwe": 62.7,
-      "inputCost": 0.89,
-      "outputCost": 1.5069,
-      "cachedReadCost": 0.2,
+      "inputCost": 0.762212,
+      "outputCost": 1.5625,
+      "cachedReadCost": 0.29,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
     },
@@ -1061,9 +1061,9 @@
       "deepSwe": 77,
       "params": "763B",
       "context": "1M",
-      "inputCost": 0.15,
-      "outputCost": 0.6,
-      "cachedReadCost": 0.003,
+      "inputCost": 0.026,
+      "outputCost": 0.26,
+      "cachedReadCost": 0.0013,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "addedOn": "2026-11-15"
@@ -1416,6 +1416,34 @@
       "hfUrl": "https://openrouter.ai/google/gemini-3.8-flash"
     },
     {
+      "name": "Gemini 3.8 Flash Lite Tts",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
+    },
+    {
+      "name": "Gemini 3.8 Flash Tts",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
+    },
+    {
       "name": "Gemini 4 Argon",
       "rank": 10,
       "benchRanks": {
@@ -1681,6 +1709,20 @@
       "na": true,
       "naSince": "2026-11-21",
       "addedOn": "2026-11-21"
+    },
+    {
+      "name": "Gemini Transcribe 1",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
     },
     {
       "name": "GLM 5.3 FlashX",
@@ -2387,9 +2429,9 @@
       "terminalBench2": 91.9,
       "terminalBench4": 38.5,
       "deepSwe": 72.7,
-      "inputCost": 5.5,
-      "outputCost": 33.0,
-      "cachedReadCost": 0.55,
+      "inputCost": 5.0,
+      "outputCost": 30.0,
+      "cachedReadCost": 0.5,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/openai/gpt-5.6-sol"
     },
@@ -3549,9 +3591,9 @@
       "terminalBench2": 88.3,
       "terminalBench4": 22.4,
       "deepSwe": 67.5,
-      "inputCost": 1.5,
-      "outputCost": 7.5,
-      "cachedReadCost": 0.15,
+      "inputCost": 0.192,
+      "outputCost": 15.9,
+      "cachedReadCost": 0.182,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3"
     },
@@ -3596,7 +3638,7 @@
       "deepSwe": 75.5,
       "params": "2.8T",
       "context": "1M",
-      "inputCost": 0.253,
+      "inputCost": 0.21,
       "outputCost": 8.1,
       "cachedReadCost": 0.18,
       "plan": "openrouter",
@@ -4845,9 +4887,9 @@
       "terminalBench2": 73,
       "terminalBench4": 5.6,
       "deepSwe": 42.2,
-      "inputCost": 0.04,
-      "outputCost": 1.35,
-      "cachedReadCost": 0.018,
+      "inputCost": 0.035,
+      "outputCost": 1.5,
+      "cachedReadCost": 0.0175,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
     },
@@ -5402,6 +5444,48 @@
       "addedOn": "2026-12-09"
     },
     {
+      "name": "Voxtral Mini Transcribe 3",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
+    },
+    {
+      "name": "Voxtral Small Transcribe 3",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
+    },
+    {
+      "name": "Voxtral Tts 3",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
+    },
+    {
       "name": "Voyage 4",
       "rank": null,
       "codingIndex": null,
@@ -5428,13 +5512,41 @@
       "na": true,
       "naSince": "2026-11-20",
       "addedOn": "2026-11-20"
+    },
+    {
+      "name": "Whisper Large V3",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
+    },
+    {
+      "name": "Whisper Large V3 Turbo",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-14",
+      "addedOn": "2026-12-14"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-13",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-13",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-13",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-13"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-14",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-14",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-14"
 }
