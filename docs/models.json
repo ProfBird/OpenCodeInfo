@@ -1,8 +1,8 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-14",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-15",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-14",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-15",
   "models": [
     {
       "name": "Amazon Ergo 1.0",
@@ -270,8 +270,7 @@
       "outputCost": 40.0,
       "cachedReadCost": 0.2,
       "plan": "openrouter",
-      "hfUrl": "https://openrouter.ai/anthropic/claude-fable-5.2",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://openrouter.ai/anthropic/claude-fable-5.2"
     },
     {
       "name": "Claude Haiku 4.5",
@@ -940,9 +939,9 @@
       "terminalBench2": 87.9,
       "terminalBench4": 14.1,
       "deepSwe": 62.7,
-      "inputCost": 0.762212,
-      "outputCost": 1.5625,
-      "cachedReadCost": 0.29,
+      "inputCost": 0.67276,
+      "outputCost": 1.5592,
+      "cachedReadCost": 0.21,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
     },
@@ -1061,12 +1060,11 @@
       "deepSwe": 77,
       "params": "763B",
       "context": "1M",
-      "inputCost": 0.026,
-      "outputCost": 0.26,
-      "cachedReadCost": 0.0013,
+      "inputCost": 0.036,
+      "outputCost": 0.5,
+      "cachedReadCost": 0.01,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
     },
     {
       "name": "DeepSeek V4.1 Flash 1017 Free",
@@ -1091,6 +1089,34 @@
       "params": "763B",
       "plan": "zen",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0.3,
+      "outputCost": 1.2,
+      "cachedReadCost": 0.006,
+      "context": "1M",
+      "params": null,
+      "plan": "go",
+      "na": true,
+      "naSince": "2026-12-15",
+      "addedOn": "2026-12-15"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0.6,
+      "outputCost": 2.4,
+      "cachedReadCost": 0.012,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "na": true,
+      "naSince": "2026-12-15",
+      "addedOn": "2026-12-15"
     },
     {
       "name": "DeepSeek V4.1 Flash Ultra Fast",
@@ -1137,8 +1163,7 @@
       "outputCost": 0.0,
       "cachedReadCost": 0,
       "plan": "openrouter",
-      "hfUrl": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://openrouter.ai/baidu/ernie-5.5-flash-preview"
     },
     {
       "name": "Exo Free",
@@ -1557,8 +1582,7 @@
       "outputCost": 20.0,
       "cachedReadCost": 0.2,
       "plan": "openrouter",
-      "hfUrl": "https://openrouter.ai/google/gemini-4-carbon",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://openrouter.ai/google/gemini-4-carbon"
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -2744,8 +2768,7 @@
       "outputCost": 5.0,
       "cachedReadCost": 0.05,
       "plan": "openrouter",
-      "hfUrl": "https://openrouter.ai/openai/gpt-6.1-terra",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://openrouter.ai/openai/gpt-6.1-terra"
     },
     {
       "name": "GPT-6.2 Astra",
@@ -3216,8 +3239,7 @@
       "outputCost": 1.2505,
       "cachedReadCost": 0.021,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/tencent/Hy4-preview",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://huggingface.co/tencent/Hy4-preview"
     },
     {
       "name": "Hy4 flash",
@@ -3399,8 +3421,7 @@
       "outputCost": 0.0,
       "cachedReadCost": 0,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
     },
     {
       "name": "Inkling Free",
@@ -3642,8 +3663,7 @@
       "outputCost": 8.1,
       "cachedReadCost": 0.18,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     },
     {
       "name": "Kokoro 82m",
@@ -4202,8 +4222,7 @@
       "outputCost": 0.3,
       "cachedReadCost": 0.0075,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
     },
     {
       "name": "MiniMax M3.1 Flash Free",
@@ -4296,8 +4315,7 @@
       "outputCost": 0.5,
       "cachedReadCost": 0.004,
       "plan": "openrouter",
-      "hfUrl": "https://openrouter.ai/meta/muse-ember",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://openrouter.ai/meta/muse-ember"
     },
     {
       "name": "Muse Ember 1.0",
@@ -4750,8 +4768,7 @@
       "outputCost": 0.0,
       "cachedReadCost": 0,
       "plan": "openrouter",
-      "hfUrl": "https://openrouter.ai/particle-ai/particle-1",
-      "addedOn": "2026-11-15"
+      "hfUrl": "https://openrouter.ai/particle-ai/particle-1"
     },
     {
       "name": "Pulse Alpha Free",
@@ -4942,7 +4959,7 @@
       "outputCost": 0.47,
       "cachedReadCost": 0.016,
       "plan": "openrouter",
-      "hfUrl": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+      "hfUrl": "https://openrouter.ai/qwen/qwen3.8-flash"
     },
     {
       "name": "Qwen3.8 Max",
@@ -5542,11 +5559,11 @@
       "addedOn": "2026-12-14"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-14",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-14",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-14",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-14"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-15",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-15",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-15",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-15",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-15",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-15",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-15"
 }
