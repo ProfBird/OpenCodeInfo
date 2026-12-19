@@ -1,8 +1,8 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-18",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-19",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-18",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-19",
   "models": [
     {
       "name": "Amazon Ergo 1.0",
@@ -939,7 +939,7 @@
       "terminalBench2": 87.9,
       "terminalBench4": 14.1,
       "deepSwe": 62.7,
-      "inputCost": 0.888188,
+      "inputCost": 0.881228,
       "outputCost": 1.5082,
       "cachedReadCost": 0.2,
       "plan": "openrouter",
@@ -987,9 +987,9 @@
       "terminalBench2": 87.9,
       "terminalBench4": 14.1,
       "deepSwe": 62.7,
-      "inputCost": 1.32,
-      "outputCost": 3.96,
-      "cachedReadCost": 0.044,
+      "inputCost": 0.66,
+      "outputCost": 1.98,
+      "cachedReadCost": 0.022,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
     },
@@ -1621,8 +1621,7 @@
       "cachedReadCost": 0.15,
       "context": "1M",
       "params": null,
-      "plan": "zen",
-      "addedOn": "2026-11-19"
+      "plan": "zen"
     },
     {
       "name": "Gemini 4 Neon",
@@ -1660,7 +1659,6 @@
       "plan": "go",
       "na": true,
       "naSince": "2026-11-19",
-      "addedOn": "2026-11-19",
       "alsoOnZen": true
     },
     {
@@ -1708,6 +1706,18 @@
       "alsoOnZen": true
     },
     {
+      "name": "Gemini Helium",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "cachedReadCost": 0.075,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "addedOn": "2026-12-19"
+    },
+    {
       "name": "Gemini Nano Banana 2.1",
       "rank": null,
       "codingIndex": null,
@@ -1718,8 +1728,7 @@
       "params": null,
       "plan": "zen",
       "na": true,
-      "naSince": "2026-11-19",
-      "addedOn": "2026-11-19"
+      "naSince": "2026-11-19"
     },
     {
       "name": "Gemini Nano Banana 3",
@@ -1951,6 +1960,18 @@
       "params": "744B",
       "plan": "zen",
       "hfUrl": "https://docs.z.ai/guides/llm/glm-5.3"
+    },
+    {
+      "name": "GLM-5.3 Fast",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 2.8,
+      "outputCost": 8.8,
+      "cachedReadCost": 0.52,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "addedOn": "2026-12-19"
     },
     {
       "name": "GLM-5.3-Flash",
@@ -2587,7 +2608,6 @@
       "plan": "go",
       "na": true,
       "naSince": "2026-11-19",
-      "addedOn": "2026-11-19",
       "alsoOnZen": true
     },
     {
@@ -2601,8 +2621,7 @@
       "params": null,
       "plan": "zen",
       "na": true,
-      "naSince": "2026-11-19",
-      "addedOn": "2026-11-19"
+      "naSince": "2026-11-19"
     },
     {
       "name": "GPT Live 1",
@@ -2615,8 +2634,7 @@
       "params": null,
       "plan": "zen",
       "na": true,
-      "naSince": "2026-11-19",
-      "addedOn": "2026-11-19"
+      "naSince": "2026-11-19"
     },
     {
       "name": "GPT Live 1.1",
@@ -3061,8 +3079,7 @@
       "params": null,
       "plan": "zen",
       "na": true,
-      "naSince": "2026-11-19",
-      "addedOn": "2026-11-19"
+      "naSince": "2026-11-19"
     },
     {
       "name": "Grok Imagine Video 1.5",
@@ -3501,6 +3518,21 @@
       "alsoOnZen": true
     },
     {
+      "name": "Jev 1.16",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0.021,
+      "outputCost": 0,
+      "cachedReadCost": 0,
+      "context": "1M",
+      "params": null,
+      "plan": "go",
+      "na": true,
+      "naSince": "2026-12-19",
+      "alsoOnZen": true,
+      "addedOn": "2026-12-19"
+    },
+    {
       "name": "Kimi K2.5",
       "rank": 93,
       "benchRanks": {
@@ -3676,6 +3708,18 @@
       "cachedReadCost": 0.155,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+    },
+    {
+      "name": "Kimi K3.1 Pro Fast",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 4.0,
+      "outputCost": 20.0,
+      "cachedReadCost": 0.4,
+      "context": "1M",
+      "params": null,
+      "plan": "zen",
+      "addedOn": "2026-12-19"
     },
     {
       "name": "Kokoro 82m",
@@ -4361,7 +4405,8 @@
       "context": "1M",
       "params": null,
       "plan": "go",
-      "addedOn": "2026-12-16"
+      "addedOn": "2026-12-16",
+      "alsoOnZen": true
     },
     {
       "name": "Muse Ember 1.1 Free",
@@ -4965,9 +5010,9 @@
       "terminalBench2": 73,
       "terminalBench4": 5.6,
       "deepSwe": 42.2,
-      "inputCost": 0.04,
-      "outputCost": 1.35,
-      "cachedReadCost": 0.018,
+      "inputCost": 0.06,
+      "outputCost": 1.96,
+      "cachedReadCost": 0.059,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
     },
@@ -5444,8 +5489,7 @@
       "params": null,
       "plan": "zen",
       "na": true,
-      "naSince": "2026-11-26",
-      "addedOn": "2026-11-19"
+      "naSince": "2026-11-26"
     },
     {
       "name": "Tinsel Alpha Free",
@@ -5618,11 +5662,11 @@
       "addedOn": "2026-12-14"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-18",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-18",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-18",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-18",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-18",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-18",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-18"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-19",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-19",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-19",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-19",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-19",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-19",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-19"
 }
