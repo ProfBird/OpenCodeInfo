@@ -1,15 +1,15 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-22",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-23",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-22",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-23",
   "models": [
     {
       "name": "Amazon Ergo 1.0",
-      "rank": 22,
+      "rank": 23,
       "benchRanks": {
-        "bugHunt": 16,
-        "terminalBench4": 37,
+        "bugHunt": 17,
+        "terminalBench4": 39,
         "deepSwe": 10
       },
       "codingIndex": null,
@@ -26,10 +26,10 @@
     },
     {
       "name": "Amazon Ergo 1.0",
-      "rank": 22,
+      "rank": 23,
       "benchRanks": {
-        "bugHunt": 16,
-        "terminalBench4": 37,
+        "bugHunt": 17,
+        "terminalBench4": 39,
         "deepSwe": 10
       },
       "codingIndex": null,
@@ -55,7 +55,7 @@
         "swePro": 10,
         "frontierCode2": 34,
         "terminalBench2": 32,
-        "terminalBench4": 62,
+        "terminalBench4": 64,
         "deepSwe": 54
       },
       "codingIndex": null,
@@ -79,7 +79,7 @@
         "swePro": 10,
         "frontierCode2": 34,
         "terminalBench2": 32,
-        "terminalBench4": 62,
+        "terminalBench4": 64,
         "deepSwe": 54
       },
       "codingIndex": null,
@@ -147,13 +147,13 @@
     },
     {
       "name": "Claude Fable 5",
-      "rank": 26,
+      "rank": 27,
       "benchRanks": {
         "codingIndex": 7,
         "swePro": 5,
-        "bugHunt": 28,
+        "bugHunt": 29,
         "terminalBench2": 23,
-        "terminalBench4": 24,
+        "terminalBench4": 26,
         "deepSwe": 23
       },
       "params": "10T",
@@ -172,13 +172,13 @@
     },
     {
       "name": "Claude Fable 5",
-      "rank": 26,
+      "rank": 27,
       "benchRanks": {
         "codingIndex": 7,
         "swePro": 5,
-        "bugHunt": 28,
+        "bugHunt": 29,
         "terminalBench2": 23,
-        "terminalBench4": 24,
+        "terminalBench4": 26,
         "deepSwe": 23
       },
       "params": "10T",
@@ -197,14 +197,14 @@
     },
     {
       "name": "Claude Fable 5.1",
-      "rank": 14,
+      "rank": 15,
       "benchRanks": {
         "codingIndex": 1,
         "swePro": 4,
-        "bugHunt": 12,
+        "bugHunt": 13,
         "frontierCode2": 16,
         "terminalBench2": 2,
-        "terminalBench4": 13,
+        "terminalBench4": 15,
         "deepSwe": 30
       },
       "codingIndex": 81.6,
@@ -229,7 +229,7 @@
         "swePro": 1,
         "bugHunt": 5,
         "frontierCode2": 3,
-        "terminalBench4": 2,
+        "terminalBench4": 4,
         "deepSwe": 9
       },
       "codingIndex": null,
@@ -253,7 +253,7 @@
         "swePro": 1,
         "bugHunt": 5,
         "frontierCode2": 3,
-        "terminalBench4": 2,
+        "terminalBench4": 4,
         "deepSwe": 9
       },
       "codingIndex": null,
@@ -276,7 +276,7 @@
       "rank": 116,
       "benchRanks": {
         "swePro": 53,
-        "bugHunt": 52,
+        "bugHunt": 53,
         "terminalBench2": 76
       },
       "params": "100B",
@@ -293,11 +293,11 @@
     },
     {
       "name": "Claude Haiku 5.5",
-      "rank": 39,
+      "rank": 40,
       "benchRanks": {
-        "bugHunt": 37,
+        "bugHunt": 38,
         "frontierCode2": 18,
-        "terminalBench4": 28,
+        "terminalBench4": 30,
         "deepSwe": 43
       },
       "codingIndex": null,
@@ -316,11 +316,11 @@
     },
     {
       "name": "Claude Haiku 5.5",
-      "rank": 39,
+      "rank": 40,
       "benchRanks": {
-        "bugHunt": 37,
+        "bugHunt": 38,
         "frontierCode2": 18,
-        "terminalBench4": 28,
+        "terminalBench4": 30,
         "deepSwe": 43
       },
       "codingIndex": null,
@@ -399,10 +399,10 @@
       "benchRanks": {
         "codingIndex": 14,
         "swePro": 7,
-        "bugHunt": 47,
+        "bugHunt": 48,
         "frontierCode2": 32,
         "terminalBench2": 37,
-        "terminalBench4": 45,
+        "terminalBench4": 47,
         "deepSwe": 46
       },
       "params": "2T",
@@ -422,14 +422,14 @@
     },
     {
       "name": "Claude Opus 5",
-      "rank": 21,
+      "rank": 22,
       "benchRanks": {
         "codingIndex": 2,
         "swePro": 6,
-        "bugHunt": 30,
+        "bugHunt": 31,
         "frontierCode2": 21,
         "terminalBench2": 6,
-        "terminalBench4": 16,
+        "terminalBench4": 18,
         "deepSwe": 25
       },
       "params": "5T",
@@ -449,14 +449,14 @@
     },
     {
       "name": "Claude Opus 5",
-      "rank": 21,
+      "rank": 22,
       "benchRanks": {
         "codingIndex": 2,
         "swePro": 6,
-        "bugHunt": 30,
+        "bugHunt": 31,
         "frontierCode2": 21,
         "terminalBench2": 6,
-        "terminalBench4": 16,
+        "terminalBench4": 18,
         "deepSwe": 25
       },
       "params": "5T",
@@ -490,12 +490,12 @@
     },
     {
       "name": "Claude Opus 5.5",
-      "rank": 2,
+      "rank": 3,
       "benchRanks": {
         "swePro": 2,
-        "bugHunt": 15,
+        "bugHunt": 16,
         "frontierCode2": 4,
-        "terminalBench4": 2,
+        "terminalBench4": 4,
         "deepSwe": 10
       },
       "codingIndex": null,
@@ -515,12 +515,12 @@
     },
     {
       "name": "Claude Opus 5.5",
-      "rank": 2,
+      "rank": 3,
       "benchRanks": {
         "swePro": 2,
-        "bugHunt": 15,
+        "bugHunt": 16,
         "frontierCode2": 4,
-        "terminalBench4": 2,
+        "terminalBench4": 4,
         "deepSwe": 10
       },
       "codingIndex": null,
@@ -540,14 +540,16 @@
     },
     {
       "name": "Claude Opus 5.6",
-      "rank": 5,
+      "rank": 2,
       "benchRanks": {
         "bugHunt": 2,
-        "frontierCode2": 1
+        "frontierCode2": 1,
+        "terminalBench4": 1
       },
       "codingIndex": null,
       "bugHunt": 64.3,
       "frontierCode2": 57.6,
+      "terminalBench4": 70.3,
       "inputCost": 4.0,
       "outputCost": 20.0,
       "cachedReadCost": 0.2,
@@ -616,9 +618,9 @@
       "benchRanks": {
         "codingIndex": 20,
         "swePro": 17,
-        "bugHunt": 51,
+        "bugHunt": 52,
         "terminalBench2": 31,
-        "terminalBench4": 58,
+        "terminalBench4": 60,
         "deepSwe": 51
       },
       "params": "1T",
@@ -641,9 +643,9 @@
       "benchRanks": {
         "codingIndex": 20,
         "swePro": 17,
-        "bugHunt": 51,
+        "bugHunt": 52,
         "terminalBench2": 31,
-        "terminalBench4": 58,
+        "terminalBench4": 60,
         "deepSwe": 51
       },
       "params": "1T",
@@ -662,12 +664,12 @@
     },
     {
       "name": "Claude Sonnet 5.5",
-      "rank": 9,
+      "rank": 10,
       "benchRanks": {
         "swePro": 3,
         "bugHunt": 8,
         "frontierCode2": 11,
-        "terminalBench4": 5,
+        "terminalBench4": 7,
         "deepSwe": 21
       },
       "codingIndex": null,
@@ -687,12 +689,12 @@
     },
     {
       "name": "Claude Sonnet 5.5",
-      "rank": 9,
+      "rank": 10,
       "benchRanks": {
         "swePro": 3,
         "bugHunt": 8,
         "frontierCode2": 11,
-        "terminalBench4": 5,
+        "terminalBench4": 7,
         "deepSwe": 21
       },
       "codingIndex": null,
@@ -712,12 +714,16 @@
     },
     {
       "name": "Claude Sonnet 5.6",
-      "rank": 45,
+      "rank": 6,
       "benchRanks": {
-        "frontierCode2": 2
+        "bugHunt": 9,
+        "frontierCode2": 2,
+        "terminalBench4": 2
       },
       "codingIndex": null,
+      "bugHunt": 49,
       "frontierCode2": 52.1,
+      "terminalBench4": 69.4,
       "inputCost": 2.0,
       "outputCost": 10.0,
       "cachedReadCost": 0.1,
@@ -800,9 +806,9 @@
       "benchRanks": {
         "codingIndex": 26,
         "swePro": 45,
-        "bugHunt": 50,
+        "bugHunt": 51,
         "terminalBench2": 27,
-        "terminalBench4": 39,
+        "terminalBench4": 41,
         "deepSwe": 50
       },
       "params": "284B",
@@ -827,9 +833,9 @@
       "benchRanks": {
         "codingIndex": 39,
         "swePro": 45,
-        "bugHunt": 50,
+        "bugHunt": 51,
         "terminalBench2": 27,
-        "terminalBench4": 39,
+        "terminalBench4": 41,
         "deepSwe": 50
       },
       "params": "284B",
@@ -853,7 +859,7 @@
         "codingIndex": 26,
         "swePro": 45,
         "terminalBench2": 27,
-        "terminalBench4": 39,
+        "terminalBench4": 41,
         "deepSwe": 50
       },
       "params": "284B",
@@ -875,9 +881,9 @@
       "benchRanks": {
         "codingIndex": 26,
         "swePro": 45,
-        "bugHunt": 50,
+        "bugHunt": 51,
         "terminalBench2": 27,
-        "terminalBench4": 39,
+        "terminalBench4": 41,
         "deepSwe": 50
       },
       "params": "284B",
@@ -931,9 +937,9 @@
       "benchRanks": {
         "codingIndex": 27,
         "swePro": 38,
-        "bugHunt": 46,
+        "bugHunt": 47,
         "terminalBench2": 13,
-        "terminalBench4": 54,
+        "terminalBench4": 56,
         "deepSwe": 41
       },
       "params": "1.6T",
@@ -956,9 +962,9 @@
       "benchRanks": {
         "codingIndex": 35,
         "swePro": 38,
-        "bugHunt": 46,
+        "bugHunt": 47,
         "terminalBench2": 13,
-        "terminalBench4": 54,
+        "terminalBench4": 56,
         "deepSwe": 41
       },
       "params": "1.6T",
@@ -981,9 +987,9 @@
       "benchRanks": {
         "codingIndex": 27,
         "swePro": 38,
-        "bugHunt": 46,
+        "bugHunt": 47,
         "terminalBench2": 13,
-        "terminalBench4": 54,
+        "terminalBench4": 56,
         "deepSwe": 41
       },
       "codingIndex": 68.83,
@@ -1007,7 +1013,7 @@
         "codingIndex": 27,
         "swePro": 38,
         "terminalBench2": 13,
-        "terminalBench4": 54,
+        "terminalBench4": 56,
         "deepSwe": 41
       },
       "params": "1.6T",
@@ -1025,12 +1031,12 @@
     },
     {
       "name": "DeepSeek V4.1 Flash 1017",
-      "rank": 17,
+      "rank": 18,
       "benchRanks": {
-        "bugHunt": 13,
+        "bugHunt": 14,
         "frontierCode2": 27,
         "terminalBench2": 3,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 3
       },
       "codingIndex": null,
@@ -1049,12 +1055,12 @@
     },
     {
       "name": "DeepSeek V4.1 Flash 1017",
-      "rank": 17,
+      "rank": 18,
       "benchRanks": {
-        "bugHunt": 13,
+        "bugHunt": 14,
         "frontierCode2": 27,
         "terminalBench2": 3,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 3
       },
       "codingIndex": null,
@@ -1073,12 +1079,12 @@
     },
     {
       "name": "DeepSeek V4.1 Flash 1017",
-      "rank": 17,
+      "rank": 18,
       "benchRanks": {
-        "bugHunt": 13,
+        "bugHunt": 14,
         "frontierCode2": 27,
         "terminalBench2": 3,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 3
       },
       "codingIndex": null,
@@ -1098,12 +1104,12 @@
     },
     {
       "name": "DeepSeek V4.1 Flash 1017 Free",
-      "rank": 17,
+      "rank": 18,
       "benchRanks": {
-        "bugHunt": 13,
+        "bugHunt": 14,
         "frontierCode2": 27,
         "terminalBench2": 3,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 3
       },
       "codingIndex": null,
@@ -1150,12 +1156,12 @@
     },
     {
       "name": "DeepSeek V4.1 Flash Ultra Fast",
-      "rank": 17,
+      "rank": 18,
       "benchRanks": {
-        "bugHunt": 13,
+        "bugHunt": 14,
         "frontierCode2": 27,
         "terminalBench2": 3,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 3
       },
       "codingIndex": null,
@@ -1175,9 +1181,9 @@
     },
     {
       "name": "ERNIE-5.5-Flash-Preview Free",
-      "rank": 29,
+      "rank": 30,
       "benchRanks": {
-        "terminalBench4": 21,
+        "terminalBench4": 23,
         "deepSwe": 20
       },
       "codingIndex": null,
@@ -1277,12 +1283,12 @@
     },
     {
       "name": "Gemini 3.1 Pro",
-      "rank": 89,
+      "rank": 90,
       "benchRanks": {
         "codingIndex": 27,
         "swePro": 48,
         "terminalBench2": 47,
-        "terminalBench4": 65
+        "terminalBench4": 67
       },
       "params": "1T",
       "context": "1M",
@@ -1380,9 +1386,9 @@
       "rank": 53,
       "benchRanks": {
         "codingIndex": 10,
-        "bugHunt": 36,
+        "bugHunt": 37,
         "terminalBench2": 18,
-        "terminalBench4": 56,
+        "terminalBench4": 58,
         "deepSwe": 36
       },
       "params": "600B",
@@ -1403,9 +1409,9 @@
       "rank": 53,
       "benchRanks": {
         "codingIndex": 10,
-        "bugHunt": 36,
+        "bugHunt": 37,
         "terminalBench2": 18,
-        "terminalBench4": 56,
+        "terminalBench4": 58,
         "deepSwe": 36
       },
       "params": "600B",
@@ -1424,12 +1430,12 @@
     },
     {
       "name": "Gemini 3.8 Flash",
-      "rank": 36,
+      "rank": 38,
       "benchRanks": {
         "codingIndex": 8,
-        "bugHunt": 41,
+        "bugHunt": 42,
         "terminalBench2": 5,
-        "terminalBench4": 49,
+        "terminalBench4": 51,
         "deepSwe": 13
       },
       "codingIndex": 76.29,
@@ -1447,12 +1453,12 @@
     },
     {
       "name": "Gemini 3.8 Flash",
-      "rank": 36,
+      "rank": 38,
       "benchRanks": {
         "codingIndex": 8,
-        "bugHunt": 41,
+        "bugHunt": 42,
         "terminalBench2": 5,
-        "terminalBench4": 49,
+        "terminalBench4": 51,
         "deepSwe": 13
       },
       "codingIndex": 76.29,
@@ -1500,11 +1506,11 @@
     },
     {
       "name": "Gemini 4 Argon",
-      "rank": 11,
+      "rank": 12,
       "benchRanks": {
-        "bugHunt": 17,
+        "bugHunt": 18,
         "frontierCode2": 22,
-        "terminalBench4": 15,
+        "terminalBench4": 17,
         "deepSwe": 2
       },
       "codingIndex": null,
@@ -1524,11 +1530,11 @@
     },
     {
       "name": "Gemini 4 Argon",
-      "rank": 11,
+      "rank": 12,
       "benchRanks": {
-        "bugHunt": 17,
+        "bugHunt": 18,
         "frontierCode2": 22,
-        "terminalBench4": 15,
+        "terminalBench4": 17,
         "deepSwe": 2
       },
       "codingIndex": null,
@@ -1548,11 +1554,11 @@
     },
     {
       "name": "Gemini 4 Argon Contributor",
-      "rank": 11,
+      "rank": 12,
       "benchRanks": {
-        "bugHunt": 17,
+        "bugHunt": 18,
         "frontierCode2": 22,
-        "terminalBench4": 15,
+        "terminalBench4": 17,
         "deepSwe": 2
       },
       "codingIndex": null,
@@ -1573,11 +1579,11 @@
     },
     {
       "name": "Gemini 4 Carbon",
-      "rank": 7,
+      "rank": 8,
       "benchRanks": {
         "bugHunt": 6,
         "frontierCode2": 10,
-        "terminalBench4": 4
+        "terminalBench4": 6
       },
       "codingIndex": null,
       "bugHunt": 57.3,
@@ -1593,11 +1599,11 @@
     },
     {
       "name": "Gemini 4 Carbon",
-      "rank": 7,
+      "rank": 8,
       "benchRanks": {
         "bugHunt": 6,
         "frontierCode2": 10,
-        "terminalBench4": 4
+        "terminalBench4": 6
       },
       "codingIndex": null,
       "swePro": null,
@@ -1616,11 +1622,11 @@
     },
     {
       "name": "Gemini 4 Hydrogen",
-      "rank": 18,
+      "rank": 19,
       "benchRanks": {
-        "bugHunt": 21,
+        "bugHunt": 22,
         "frontierCode2": 13,
-        "terminalBench4": 14
+        "terminalBench4": 16
       },
       "codingIndex": null,
       "bugHunt": 32.7,
@@ -1636,11 +1642,11 @@
     },
     {
       "name": "Gemini 4 Neon",
-      "rank": 6,
+      "rank": 7,
       "benchRanks": {
         "bugHunt": 4,
         "frontierCode2": 5,
-        "terminalBench4": 8
+        "terminalBench4": 10
       },
       "codingIndex": null,
       "bugHunt": 60.4,
@@ -1655,11 +1661,11 @@
     },
     {
       "name": "Gemini 4 Neon",
-      "rank": 6,
+      "rank": 7,
       "benchRanks": {
         "bugHunt": 4,
         "frontierCode2": 5,
-        "terminalBench4": 8
+        "terminalBench4": 10
       },
       "codingIndex": null,
       "swePro": null,
@@ -1735,11 +1741,11 @@
     },
     {
       "name": "Gemini Helium",
-      "rank": 13,
+      "rank": 14,
       "benchRanks": {
-        "bugHunt": 9,
+        "bugHunt": 10,
         "frontierCode2": 14,
-        "terminalBench4": 10
+        "terminalBench4": 12
       },
       "codingIndex": null,
       "bugHunt": 45,
@@ -1812,10 +1818,10 @@
       "rank": 44,
       "benchRanks": {
         "codingIndex": 21,
-        "bugHunt": 43,
+        "bugHunt": 44,
         "frontierCode2": 33,
         "terminalBench2": 23,
-        "terminalBench4": 36,
+        "terminalBench4": 38,
         "deepSwe": 40
       },
       "codingIndex": 71.5,
@@ -1922,13 +1928,13 @@
     },
     {
       "name": "GLM-5.3",
-      "rank": 34,
+      "rank": 35,
       "benchRanks": {
         "codingIndex": 13,
-        "bugHunt": 39,
+        "bugHunt": 40,
         "frontierCode2": 27,
         "terminalBench2": 12,
-        "terminalBench4": 27,
+        "terminalBench4": 29,
         "deepSwe": 33
       },
       "params": "744B",
@@ -1947,13 +1953,13 @@
     },
     {
       "name": "GLM-5.3",
-      "rank": 34,
+      "rank": 35,
       "benchRanks": {
         "codingIndex": 13,
-        "bugHunt": 39,
+        "bugHunt": 40,
         "frontierCode2": 27,
         "terminalBench2": 12,
-        "terminalBench4": 27,
+        "terminalBench4": 29,
         "deepSwe": 33
       },
       "params": "744B",
@@ -1973,13 +1979,13 @@
     },
     {
       "name": "GLM-5.3",
-      "rank": 34,
+      "rank": 35,
       "benchRanks": {
         "codingIndex": 13,
-        "bugHunt": 39,
+        "bugHunt": 40,
         "frontierCode2": 27,
         "terminalBench2": 12,
-        "terminalBench4": 27,
+        "terminalBench4": 29,
         "deepSwe": 33
       },
       "codingIndex": 74.76,
@@ -2014,10 +2020,10 @@
       "rank": 44,
       "benchRanks": {
         "codingIndex": 21,
-        "bugHunt": 43,
+        "bugHunt": 44,
         "frontierCode2": 33,
         "terminalBench2": 23,
-        "terminalBench4": 36,
+        "terminalBench4": 38,
         "deepSwe": 40
       },
       "params": "320B",
@@ -2041,10 +2047,10 @@
       "rank": 44,
       "benchRanks": {
         "codingIndex": 21,
-        "bugHunt": 43,
+        "bugHunt": 44,
         "frontierCode2": 33,
         "terminalBench2": 23,
-        "terminalBench4": 36,
+        "terminalBench4": 38,
         "deepSwe": 40
       },
       "params": "320B",
@@ -2056,9 +2062,9 @@
       "terminalBench2": 84.3,
       "terminalBench4": 37,
       "deepSwe": 63.4,
-      "inputCost": 0.11,
-      "outputCost": 0.6,
-      "cachedReadCost": 0.02,
+      "inputCost": 0.075,
+      "outputCost": 0.25,
+      "cachedReadCost": 0.015,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash"
     },
@@ -2067,10 +2073,10 @@
       "rank": 44,
       "benchRanks": {
         "codingIndex": 21,
-        "bugHunt": 43,
+        "bugHunt": 44,
         "frontierCode2": 33,
         "terminalBench2": 23,
-        "terminalBench4": 36,
+        "terminalBench4": 38,
         "deepSwe": 40
       },
       "codingIndex": 71.5,
@@ -2093,7 +2099,7 @@
       "name": "GLM-5.4",
       "rank": 37,
       "benchRanks": {
-        "terminalBench4": 26
+        "terminalBench4": 28
       },
       "codingIndex": null,
       "terminalBench4": 44.2,
@@ -2109,7 +2115,7 @@
       "name": "GLM-5.4",
       "rank": 37,
       "benchRanks": {
-        "terminalBench4": 26
+        "terminalBench4": 28
       },
       "codingIndex": null,
       "swePro": null,
@@ -2334,7 +2340,7 @@
       "benchRanks": {
         "codingIndex": 39,
         "terminalBench2": 55,
-        "terminalBench4": 66
+        "terminalBench4": 68
       },
       "params": "85B",
       "context": "400K",
@@ -2417,9 +2423,9 @@
       "benchRanks": {
         "codingIndex": 22,
         "swePro": 18,
-        "bugHunt": 25,
+        "bugHunt": 26,
         "terminalBench2": 22,
-        "terminalBench4": 50,
+        "terminalBench4": 52,
         "deepSwe": 31
       },
       "params": "85B",
@@ -2443,9 +2449,9 @@
       "benchRanks": {
         "codingIndex": 22,
         "swePro": 18,
-        "bugHunt": 25,
+        "bugHunt": 26,
         "terminalBench2": 22,
-        "terminalBench4": 50,
+        "terminalBench4": 52,
         "deepSwe": 31
       },
       "params": "85B",
@@ -2479,14 +2485,14 @@
     },
     {
       "name": "GPT 5.6 Sol",
-      "rank": 27,
+      "rank": 28,
       "benchRanks": {
         "codingIndex": 3,
         "swePro": 13,
-        "bugHunt": 14,
+        "bugHunt": 15,
         "frontierCode2": 18,
         "terminalBench2": 1,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 15
       },
       "params": "635B",
@@ -2506,14 +2512,14 @@
     },
     {
       "name": "GPT 5.6 Sol",
-      "rank": 27,
+      "rank": 28,
       "benchRanks": {
         "codingIndex": 3,
         "swePro": 13,
-        "bugHunt": 14,
+        "bugHunt": 15,
         "frontierCode2": 18,
         "terminalBench2": 1,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 15
       },
       "params": "635B",
@@ -2525,21 +2531,21 @@
       "terminalBench2": 91.9,
       "terminalBench4": 38.5,
       "deepSwe": 72.7,
-      "inputCost": 5.0,
-      "outputCost": 30.0,
-      "cachedReadCost": 0.5,
+      "inputCost": 5.5,
+      "outputCost": 33.0,
+      "cachedReadCost": 0.55,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/openai/gpt-5.6-sol"
     },
     {
       "name": "GPT 5.6 Terra",
-      "rank": 41,
+      "rank": 42,
       "benchRanks": {
         "codingIndex": 6,
         "swePro": 15,
-        "bugHunt": 23,
+        "bugHunt": 24,
         "terminalBench2": 15,
-        "terminalBench4": 47,
+        "terminalBench4": 49,
         "deepSwe": 24
       },
       "params": "635B",
@@ -2558,13 +2564,13 @@
     },
     {
       "name": "GPT 5.6 Terra",
-      "rank": 41,
+      "rank": 42,
       "benchRanks": {
         "codingIndex": 6,
         "swePro": 15,
-        "bugHunt": 23,
+        "bugHunt": 24,
         "terminalBench2": 15,
-        "terminalBench4": 47,
+        "terminalBench4": 49,
         "deepSwe": 24
       },
       "params": "635B",
@@ -2583,13 +2589,13 @@
     },
     {
       "name": "GPT 6 Astra",
-      "rank": 10,
+      "rank": 11,
       "benchRanks": {
         "codingIndex": 4,
-        "bugHunt": 9,
+        "bugHunt": 10,
         "frontierCode2": 8,
         "terminalBench2": 8,
-        "terminalBench4": 11,
+        "terminalBench4": 13,
         "deepSwe": 12
       },
       "codingIndex": 76.94,
@@ -2608,13 +2614,13 @@
     },
     {
       "name": "GPT 6 Astra",
-      "rank": 10,
+      "rank": 11,
       "benchRanks": {
         "codingIndex": 4,
-        "bugHunt": 9,
+        "bugHunt": 10,
         "frontierCode2": 8,
         "terminalBench2": 8,
-        "terminalBench4": 11,
+        "terminalBench4": 13,
         "deepSwe": 12
       },
       "codingIndex": 76.94,
@@ -2703,9 +2709,9 @@
       "name": "GPT-6 Luna",
       "rank": 51,
       "benchRanks": {
-        "bugHunt": 40,
+        "bugHunt": 41,
         "frontierCode2": 25,
-        "terminalBench4": 52,
+        "terminalBench4": 54,
         "deepSwe": 34
       },
       "codingIndex": null,
@@ -2727,9 +2733,9 @@
       "name": "GPT-6 Luna",
       "rank": 51,
       "benchRanks": {
-        "bugHunt": 40,
+        "bugHunt": 41,
         "frontierCode2": 25,
-        "terminalBench4": 52,
+        "terminalBench4": 54,
         "deepSwe": 34
       },
       "codingIndex": null,
@@ -2749,11 +2755,11 @@
     },
     {
       "name": "GPT-6 Sol",
-      "rank": 25,
+      "rank": 26,
       "benchRanks": {
-        "bugHunt": 27,
+        "bugHunt": 28,
         "frontierCode2": 15,
-        "terminalBench4": 18,
+        "terminalBench4": 20,
         "deepSwe": 25
       },
       "codingIndex": null,
@@ -2772,11 +2778,11 @@
     },
     {
       "name": "GPT-6.1 Sol",
-      "rank": 12,
+      "rank": 13,
       "benchRanks": {
-        "bugHunt": 11,
+        "bugHunt": 12,
         "frontierCode2": 12,
-        "terminalBench4": 9,
+        "terminalBench4": 11,
         "deepSwe": 18
       },
       "codingIndex": null,
@@ -2794,11 +2800,11 @@
     },
     {
       "name": "GPT-6.1 Sol",
-      "rank": 12,
+      "rank": 13,
       "benchRanks": {
-        "bugHunt": 11,
+        "bugHunt": 12,
         "frontierCode2": 12,
-        "terminalBench4": 9,
+        "terminalBench4": 11,
         "deepSwe": 18
       },
       "codingIndex": null,
@@ -2818,10 +2824,10 @@
     },
     {
       "name": "GPT-6.1 Terra",
-      "rank": 20,
+      "rank": 21,
       "benchRanks": {
-        "bugHunt": 17,
-        "terminalBench4": 16
+        "bugHunt": 18,
+        "terminalBench4": 18
       },
       "codingIndex": null,
       "swePro": null,
@@ -2840,11 +2846,11 @@
     },
     {
       "name": "GPT-6.2 Astra",
-      "rank": 4,
+      "rank": 5,
       "benchRanks": {
         "bugHunt": 3,
         "frontierCode2": 6,
-        "terminalBench4": 6
+        "terminalBench4": 8
       },
       "codingIndex": null,
       "bugHunt": 62.7,
@@ -2859,11 +2865,11 @@
     },
     {
       "name": "GPT-6.2 Astra",
-      "rank": 4,
+      "rank": 5,
       "benchRanks": {
         "bugHunt": 3,
         "frontierCode2": 6,
-        "terminalBench4": 6
+        "terminalBench4": 8
       },
       "codingIndex": null,
       "swePro": null,
@@ -2883,11 +2889,11 @@
     },
     {
       "name": "GPT-6.2 Sol",
-      "rank": 8,
+      "rank": 9,
       "benchRanks": {
         "bugHunt": 7,
         "frontierCode2": 9,
-        "terminalBench4": 7
+        "terminalBench4": 9
       },
       "codingIndex": null,
       "bugHunt": 54.7,
@@ -2902,11 +2908,11 @@
     },
     {
       "name": "GPT-6.2 Sol",
-      "rank": 8,
+      "rank": 9,
       "benchRanks": {
         "bugHunt": 7,
         "frontierCode2": 9,
-        "terminalBench4": 7
+        "terminalBench4": 9
       },
       "codingIndex": null,
       "swePro": null,
@@ -2926,11 +2932,11 @@
     },
     {
       "name": "GPT-6.3 Astra",
-      "rank": 3,
+      "rank": 4,
       "benchRanks": {
         "bugHunt": 1,
         "frontierCode2": 7,
-        "terminalBench4": 1
+        "terminalBench4": 3
       },
       "codingIndex": null,
       "bugHunt": 64.7,
@@ -2950,9 +2956,9 @@
       "benchRanks": {
         "codingIndex": 17,
         "swePro": 12,
-        "bugHunt": 44,
+        "bugHunt": 45,
         "terminalBench2": 25,
-        "terminalBench4": 56
+        "terminalBench4": 58
       },
       "params": "1.7T",
       "context": "500K",
@@ -2973,9 +2979,9 @@
       "benchRanks": {
         "codingIndex": 17,
         "swePro": 12,
-        "bugHunt": 44,
+        "bugHunt": 45,
         "terminalBench2": 25,
-        "terminalBench4": 56
+        "terminalBench4": 58
       },
       "params": "1.7T",
       "context": "500K",
@@ -2993,12 +2999,12 @@
     },
     {
       "name": "Grok 4.6",
-      "rank": 42,
+      "rank": 43,
       "benchRanks": {
         "codingIndex": 5,
-        "bugHunt": 30,
+        "bugHunt": 31,
         "terminalBench2": 8,
-        "terminalBench4": 48,
+        "terminalBench4": 50,
         "deepSwe": 35
       },
       "params": "1.7T",
@@ -3016,12 +3022,12 @@
     },
     {
       "name": "Grok 4.6",
-      "rank": 42,
+      "rank": 43,
       "benchRanks": {
         "codingIndex": 5,
-        "bugHunt": 30,
+        "bugHunt": 31,
         "terminalBench2": 8,
-        "terminalBench4": 48,
+        "terminalBench4": 50,
         "deepSwe": 35
       },
       "params": "1.7T",
@@ -3040,11 +3046,11 @@
     },
     {
       "name": "Grok 4.7",
-      "rank": 28,
+      "rank": 29,
       "benchRanks": {
-        "bugHunt": 28,
+        "bugHunt": 29,
         "frontierCode2": 18,
-        "terminalBench4": 30,
+        "terminalBench4": 32,
         "deepSwe": 21
       },
       "codingIndex": null,
@@ -3064,11 +3070,11 @@
     },
     {
       "name": "Grok 4.7",
-      "rank": 28,
+      "rank": 29,
       "benchRanks": {
-        "bugHunt": 28,
+        "bugHunt": 29,
         "frontierCode2": 18,
-        "terminalBench4": 30,
+        "terminalBench4": 32,
         "deepSwe": 21
       },
       "codingIndex": null,
@@ -3265,10 +3271,10 @@
     },
     {
       "name": "Hy4",
-      "rank": 24,
+      "rank": 25,
       "benchRanks": {
         "frontierCode2": 17,
-        "terminalBench4": 35,
+        "terminalBench4": 37,
         "deepSwe": 7
       },
       "codingIndex": null,
@@ -3286,10 +3292,10 @@
     },
     {
       "name": "Hy4",
-      "rank": 24,
+      "rank": 25,
       "benchRanks": {
         "frontierCode2": 17,
-        "terminalBench4": 35,
+        "terminalBench4": 37,
         "deepSwe": 7
       },
       "codingIndex": null,
@@ -3311,7 +3317,7 @@
       "name": "Hy4 flash",
       "rank": 61,
       "benchRanks": {
-        "terminalBench4": 59,
+        "terminalBench4": 61,
         "deepSwe": 37
       },
       "codingIndex": null,
@@ -3329,7 +3335,7 @@
       "name": "Hy4 flash",
       "rank": 61,
       "benchRanks": {
-        "terminalBench4": 59,
+        "terminalBench4": 61,
         "deepSwe": 37
       },
       "codingIndex": null,
@@ -3352,7 +3358,7 @@
       "name": "Hy4 flash Free",
       "rank": 61,
       "benchRanks": {
-        "terminalBench4": 59,
+        "terminalBench4": 61,
         "deepSwe": 37
       },
       "codingIndex": null,
@@ -3370,9 +3376,9 @@
       "rank": 59,
       "benchRanks": {
         "swePro": 11,
-        "bugHunt": 41,
+        "bugHunt": 42,
         "terminalBench2": 19,
-        "terminalBench4": 60,
+        "terminalBench4": 62,
         "deepSwe": 39
       },
       "params": "770B",
@@ -3397,9 +3403,9 @@
       "rank": 59,
       "benchRanks": {
         "swePro": 11,
-        "bugHunt": 41,
+        "bugHunt": 42,
         "terminalBench2": 19,
-        "terminalBench4": 60,
+        "terminalBench4": 62,
         "deepSwe": 39
       },
       "params": "770B",
@@ -3442,11 +3448,11 @@
     },
     {
       "name": "Inkling 2 Small Free",
-      "rank": 43,
+      "rank": 45,
       "benchRanks": {
         "frontierCode2": 26,
         "terminalBench2": 20,
-        "terminalBench4": 55,
+        "terminalBench4": 57,
         "deepSwe": 17
       },
       "codingIndex": null,
@@ -3466,11 +3472,11 @@
     },
     {
       "name": "Inkling 2 Small Free",
-      "rank": 43,
+      "rank": 45,
       "benchRanks": {
         "frontierCode2": 26,
         "terminalBench2": 20,
-        "terminalBench4": 55,
+        "terminalBench4": 57,
         "deepSwe": 17
       },
       "codingIndex": null,
@@ -3495,7 +3501,7 @@
         "codingIndex": 46,
         "swePro": 42,
         "terminalBench2": 50,
-        "terminalBench4": 69
+        "terminalBench4": 71
       },
       "params": null,
       "context": "1M",
@@ -3550,7 +3556,6 @@
       "plan": "go",
       "na": true,
       "naSince": "2026-11-23",
-      "addedOn": "2026-11-23",
       "alsoOnZen": true
     },
     {
@@ -3648,13 +3653,13 @@
     },
     {
       "name": "Kimi K3",
-      "rank": 40,
+      "rank": 41,
       "benchRanks": {
         "codingIndex": 9,
-        "bugHunt": 38,
+        "bugHunt": 39,
         "frontierCode2": 31,
         "terminalBench2": 11,
-        "terminalBench4": 46,
+        "terminalBench4": 48,
         "deepSwe": 29
       },
       "params": "2.8T",
@@ -3674,13 +3679,13 @@
     },
     {
       "name": "Kimi K3",
-      "rank": 40,
+      "rank": 41,
       "benchRanks": {
         "codingIndex": 9,
-        "bugHunt": 38,
+        "bugHunt": 39,
         "frontierCode2": 31,
         "terminalBench2": 11,
-        "terminalBench4": 46,
+        "terminalBench4": 48,
         "deepSwe": 29
       },
       "params": "2.8T",
@@ -3700,11 +3705,11 @@
     },
     {
       "name": "Kimi K3.1 Pro",
-      "rank": 15,
+      "rank": 16,
       "benchRanks": {
-        "bugHunt": 19,
+        "bugHunt": 20,
         "frontierCode2": 29,
-        "terminalBench4": 12,
+        "terminalBench4": 14,
         "deepSwe": 5
       },
       "codingIndex": null,
@@ -3723,11 +3728,11 @@
     },
     {
       "name": "Kimi K3.1 Pro",
-      "rank": 15,
+      "rank": 16,
       "benchRanks": {
-        "bugHunt": 19,
+        "bugHunt": 20,
         "frontierCode2": 29,
-        "terminalBench4": 12,
+        "terminalBench4": 14,
         "deepSwe": 5
       },
       "codingIndex": null,
@@ -3739,9 +3744,9 @@
       "deepSwe": 75.5,
       "params": "2.8T",
       "context": "1M",
-      "inputCost": 0.2298,
-      "outputCost": 8.991,
-      "cachedReadCost": 0.17205,
+      "inputCost": 0.3,
+      "outputCost": 8.0,
+      "cachedReadCost": 0.15,
       "plan": "openrouter",
       "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     },
@@ -3757,6 +3762,18 @@
       "plan": "go",
       "addedOn": "2026-12-19",
       "alsoOnZen": true
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "rank": null,
+      "codingIndex": null,
+      "inputCost": 0.3,
+      "outputCost": 1.2,
+      "cachedReadCost": 0.006,
+      "context": "1M",
+      "params": null,
+      "plan": "go",
+      "addedOn": "2026-12-23"
     },
     {
       "name": "Kokoro 82m",
@@ -3834,7 +3851,7 @@
       "benchRanks": {
         "swePro": 8,
         "terminalBench2": 29,
-        "terminalBench4": 22,
+        "terminalBench4": 24,
         "deepSwe": 44
       },
       "codingIndex": null,
@@ -3868,10 +3885,10 @@
     },
     {
       "name": "LongCat 2.5 Free",
-      "rank": 35,
+      "rank": 36,
       "benchRanks": {
         "terminalBench2": 8,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 37
       },
       "codingIndex": null,
@@ -3891,10 +3908,10 @@
     },
     {
       "name": "LongCat 2.5 Preview Free",
-      "rank": 35,
+      "rank": 36,
       "benchRanks": {
         "terminalBench2": 8,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 37
       },
       "codingIndex": null,
@@ -3929,10 +3946,10 @@
     },
     {
       "name": "LongCat-2.5",
-      "rank": 35,
+      "rank": 36,
       "benchRanks": {
         "terminalBench2": 8,
-        "terminalBench4": 31,
+        "terminalBench4": 33,
         "deepSwe": 37
       },
       "codingIndex": null,
@@ -3944,16 +3961,15 @@
       "cachedReadCost": 0.006,
       "context": "1M",
       "params": null,
-      "plan": "go",
-      "addedOn": "2026-11-23"
+      "plan": "go"
     },
     {
       "name": "MiMo V2.6 Flash",
       "rank": 46,
       "benchRanks": {
-        "bugHunt": 34,
+        "bugHunt": 35,
         "terminalBench2": 14,
-        "terminalBench4": 51,
+        "terminalBench4": 53,
         "deepSwe": 27
       },
       "codingIndex": null,
@@ -3973,9 +3989,9 @@
       "name": "MiMo V2.6 Flash",
       "rank": 46,
       "benchRanks": {
-        "bugHunt": 34,
+        "bugHunt": 35,
         "terminalBench2": 14,
-        "terminalBench4": 51,
+        "terminalBench4": 53,
         "deepSwe": 27
       },
       "codingIndex": null,
@@ -3995,11 +4011,11 @@
     },
     {
       "name": "MiMo V2.6 Pro",
-      "rank": 33,
+      "rank": 34,
       "benchRanks": {
-        "bugHunt": 35,
+        "bugHunt": 36,
         "terminalBench2": 4,
-        "terminalBench4": 43,
+        "terminalBench4": 45,
         "deepSwe": 18
       },
       "codingIndex": null,
@@ -4017,11 +4033,11 @@
     },
     {
       "name": "MiMo V2.6 Pro",
-      "rank": 33,
+      "rank": 34,
       "benchRanks": {
-        "bugHunt": 35,
+        "bugHunt": 36,
         "terminalBench2": 4,
-        "terminalBench4": 43,
+        "terminalBench4": 45,
         "deepSwe": 18
       },
       "codingIndex": null,
@@ -4156,9 +4172,9 @@
       "name": "MiMo-V2.6-Flash Free",
       "rank": 46,
       "benchRanks": {
-        "bugHunt": 34,
+        "bugHunt": 35,
         "terminalBench2": 14,
-        "terminalBench4": 51,
+        "terminalBench4": 53,
         "deepSwe": 27
       },
       "codingIndex": null,
@@ -4250,7 +4266,7 @@
     },
     {
       "name": "MiniMax M2.7",
-      "rank": 90,
+      "rank": 89,
       "benchRanks": {
         "codingIndex": 45,
         "swePro": 35,
@@ -4274,7 +4290,7 @@
         "codingIndex": 37,
         "swePro": 24,
         "terminalBench2": 46,
-        "terminalBench4": 61
+        "terminalBench4": 63
       },
       "params": "428B",
       "context": "1M",
@@ -4296,7 +4312,7 @@
         "codingIndex": 37,
         "swePro": 24,
         "terminalBench2": 46,
-        "terminalBench4": 61
+        "terminalBench4": 63
       },
       "params": "428B",
       "context": "1M",
@@ -4318,7 +4334,7 @@
         "codingIndex": 37,
         "swePro": 24,
         "terminalBench2": 46,
-        "terminalBench4": 61
+        "terminalBench4": 63
       },
       "params": "428B",
       "context": "1M",
@@ -4335,9 +4351,9 @@
     },
     {
       "name": "MiniMax M3.1 Flash",
-      "rank": 30,
+      "rank": 31,
       "benchRanks": {
-        "terminalBench4": 34,
+        "terminalBench4": 36,
         "deepSwe": 14
       },
       "codingIndex": null,
@@ -4354,9 +4370,9 @@
     },
     {
       "name": "MiniMax M3.1 Flash",
-      "rank": 30,
+      "rank": 31,
       "benchRanks": {
-        "terminalBench4": 34,
+        "terminalBench4": 36,
         "deepSwe": 14
       },
       "codingIndex": null,
@@ -4376,9 +4392,9 @@
     },
     {
       "name": "MiniMax M3.1 Flash Free",
-      "rank": 30,
+      "rank": 31,
       "benchRanks": {
-        "terminalBench4": 34,
+        "terminalBench4": 36,
         "deepSwe": 14
       },
       "codingIndex": null,
@@ -4398,7 +4414,7 @@
       "name": "MiniMax M4",
       "rank": 57,
       "benchRanks": {
-        "bugHunt": 25
+        "bugHunt": 26
       },
       "codingIndex": null,
       "bugHunt": 31.3,
@@ -4427,9 +4443,9 @@
       "name": "Mistral Large 4",
       "rank": 52,
       "benchRanks": {
-        "bugHunt": 47,
+        "bugHunt": 48,
         "frontierCode2": 30,
-        "terminalBench4": 42,
+        "terminalBench4": 44,
         "deepSwe": 42
       },
       "codingIndex": null,
@@ -4449,7 +4465,7 @@
       "name": "Muse Ember",
       "rank": 55,
       "benchRanks": {
-        "terminalBench4": 40
+        "terminalBench4": 42
       },
       "codingIndex": null,
       "swePro": null,
@@ -4470,7 +4486,7 @@
       "name": "Muse Ember 1.0",
       "rank": 55,
       "benchRanks": {
-        "terminalBench4": 40
+        "terminalBench4": 42
       },
       "codingIndex": null,
       "terminalBench4": 30.6,
@@ -4484,10 +4500,10 @@
     },
     {
       "name": "Muse Ember 1.1",
-      "rank": 31,
+      "rank": 32,
       "benchRanks": {
-        "bugHunt": 20,
-        "terminalBench4": 19
+        "bugHunt": 21,
+        "terminalBench4": 21
       },
       "codingIndex": null,
       "bugHunt": 34.8,
@@ -4503,9 +4519,9 @@
     },
     {
       "name": "Muse Ember 1.1 Free",
-      "rank": 31,
+      "rank": 32,
       "benchRanks": {
-        "bugHunt": 20
+        "bugHunt": 21
       },
       "codingIndex": null,
       "bugHunt": 34.8,
@@ -4536,9 +4552,9 @@
       "rank": 65,
       "benchRanks": {
         "codingIndex": 18,
-        "bugHunt": 44,
+        "bugHunt": 45,
         "terminalBench2": 26,
-        "terminalBench4": 63,
+        "terminalBench4": 65,
         "deepSwe": 45
       },
       "params": "405B",
@@ -4559,9 +4575,9 @@
       "rank": 65,
       "benchRanks": {
         "codingIndex": 18,
-        "bugHunt": 44,
+        "bugHunt": 45,
         "terminalBench2": 26,
-        "terminalBench4": 63,
+        "terminalBench4": 65,
         "deepSwe": 45
       },
       "params": "405B",
@@ -4584,9 +4600,9 @@
       "rank": 65,
       "benchRanks": {
         "codingIndex": 18,
-        "bugHunt": 44,
+        "bugHunt": 45,
         "terminalBench2": 26,
-        "terminalBench4": 63,
+        "terminalBench4": 65,
         "deepSwe": 45
       },
       "params": "405B",
@@ -4608,9 +4624,9 @@
       "rank": 65,
       "benchRanks": {
         "codingIndex": 18,
-        "bugHunt": 44,
+        "bugHunt": 45,
         "terminalBench2": 26,
-        "terminalBench4": 63,
+        "terminalBench4": 65,
         "deepSwe": 45
       },
       "params": "405B",
@@ -4630,12 +4646,12 @@
     },
     {
       "name": "Muse Spark 1.3",
-      "rank": 32,
+      "rank": 33,
       "benchRanks": {
         "codingIndex": 11,
-        "bugHunt": 22,
+        "bugHunt": 23,
         "terminalBench2": 7,
-        "terminalBench4": 53,
+        "terminalBench4": 55,
         "deepSwe": 6
       },
       "codingIndex": 75.78,
@@ -4653,12 +4669,12 @@
     },
     {
       "name": "Muse Spark 1.3 Contributor",
-      "rank": 32,
+      "rank": 33,
       "benchRanks": {
         "codingIndex": 11,
-        "bugHunt": 22,
+        "bugHunt": 23,
         "terminalBench2": 7,
-        "terminalBench4": 53,
+        "terminalBench4": 55,
         "deepSwe": 6
       },
       "codingIndex": 75.78,
@@ -4678,12 +4694,12 @@
     },
     {
       "name": "Muse Spark 1.3 Contributor",
-      "rank": 32,
+      "rank": 33,
       "benchRanks": {
         "codingIndex": 11,
-        "bugHunt": 22,
+        "bugHunt": 23,
         "terminalBench2": 7,
-        "terminalBench4": 53,
+        "terminalBench4": 55,
         "deepSwe": 6
       },
       "codingIndex": 75.78,
@@ -4703,12 +4719,12 @@
     },
     {
       "name": "Muse Spark 1.3 Free",
-      "rank": 32,
+      "rank": 33,
       "benchRanks": {
         "codingIndex": 11,
-        "bugHunt": 22,
+        "bugHunt": 23,
         "terminalBench2": 7,
-        "terminalBench4": 53,
+        "terminalBench4": 55,
         "deepSwe": 6
       },
       "codingIndex": 75.78,
@@ -4742,11 +4758,11 @@
     },
     {
       "name": "Muse Wonder",
-      "rank": 16,
+      "rank": 17,
       "benchRanks": {
-        "bugHunt": 24,
+        "bugHunt": 25,
         "frontierCode2": 23,
-        "terminalBench4": 20,
+        "terminalBench4": 22,
         "deepSwe": 1
       },
       "codingIndex": null,
@@ -4766,11 +4782,11 @@
     },
     {
       "name": "Muse Wonder",
-      "rank": 16,
+      "rank": 17,
       "benchRanks": {
-        "bugHunt": 24,
+        "bugHunt": 25,
         "frontierCode2": 23,
-        "terminalBench4": 20,
+        "terminalBench4": 22,
         "deepSwe": 1
       },
       "codingIndex": null,
@@ -4880,7 +4896,7 @@
       "benchRanks": {
         "swePro": 46,
         "terminalBench2": 44,
-        "terminalBench4": 68
+        "terminalBench4": 70
       },
       "codingIndex": null,
       "inputCost": 0,
@@ -4900,7 +4916,7 @@
       "benchRanks": {
         "swePro": 46,
         "terminalBench2": 44,
-        "terminalBench4": 68
+        "terminalBench4": 70
       },
       "codingIndex": null,
       "swePro": 51.78,
@@ -4936,10 +4952,10 @@
       "rank": 44,
       "benchRanks": {
         "codingIndex": 21,
-        "bugHunt": 43,
+        "bugHunt": 44,
         "frontierCode2": 33,
         "terminalBench2": 23,
-        "terminalBench4": 36,
+        "terminalBench4": 38,
         "deepSwe": 40
       },
       "params": "500B",
@@ -5101,9 +5117,9 @@
       "benchRanks": {
         "codingIndex": 30,
         "swePro": 21,
-        "bugHunt": 47,
+        "bugHunt": 48,
         "terminalBench2": 38,
-        "terminalBench4": 64,
+        "terminalBench4": 66,
         "deepSwe": 55
       },
       "params": "27B",
@@ -5126,9 +5142,9 @@
       "benchRanks": {
         "codingIndex": 16,
         "swePro": 19,
-        "bugHunt": 32,
+        "bugHunt": 33,
         "terminalBench2": 17,
-        "terminalBench4": 44,
+        "terminalBench4": 46,
         "deepSwe": 47
       },
       "params": "125B",
@@ -5152,9 +5168,9 @@
       "benchRanks": {
         "codingIndex": 16,
         "swePro": 19,
-        "bugHunt": 32,
+        "bugHunt": 33,
         "terminalBench2": 17,
-        "terminalBench4": 44,
+        "terminalBench4": 46,
         "deepSwe": 47
       },
       "params": "125B",
@@ -5177,9 +5193,9 @@
       "benchRanks": {
         "codingIndex": 19,
         "swePro": 9,
-        "bugHunt": 33,
+        "bugHunt": 34,
         "terminalBench2": 16,
-        "terminalBench4": 29,
+        "terminalBench4": 31,
         "deepSwe": 49
       },
       "params": "2.4T",
@@ -5203,9 +5219,9 @@
       "benchRanks": {
         "codingIndex": 19,
         "swePro": 9,
-        "bugHunt": 33,
+        "bugHunt": 34,
         "terminalBench2": 16,
-        "terminalBench4": 29,
+        "terminalBench4": 31,
         "deepSwe": 49
       },
       "params": "2.4T",
@@ -5242,9 +5258,9 @@
     },
     {
       "name": "Qwen4 Max",
-      "rank": 19,
+      "rank": 20,
       "benchRanks": {
-        "terminalBench4": 23,
+        "terminalBench4": 25,
         "deepSwe": 4
       },
       "codingIndex": null,
@@ -5260,9 +5276,9 @@
     },
     {
       "name": "Qwen4 Max",
-      "rank": 19,
+      "rank": 20,
       "benchRanks": {
-        "terminalBench4": 23,
+        "terminalBench4": 25,
         "deepSwe": 4
       },
       "codingIndex": null,
@@ -5282,9 +5298,9 @@
     },
     {
       "name": "Qwen4 Max Free",
-      "rank": 19,
+      "rank": 20,
       "benchRanks": {
-        "terminalBench4": 23,
+        "terminalBench4": 25,
         "deepSwe": 4
       },
       "codingIndex": null,
@@ -5297,8 +5313,7 @@
       "params": null,
       "plan": "zen",
       "na": true,
-      "naSince": "2026-11-24",
-      "addedOn": "2026-11-23"
+      "naSince": "2026-11-24"
     },
     {
       "name": "Seaglass Alpha Free",
@@ -5360,7 +5375,7 @@
       "name": "Solar Mini 4",
       "rank": 103,
       "benchRanks": {
-        "terminalBench4": 67
+        "terminalBench4": 69
       },
       "codingIndex": null,
       "swePro": null,
@@ -5441,9 +5456,9 @@
     },
     {
       "name": "Step 5",
-      "rank": 23,
+      "rank": 24,
       "benchRanks": {
-        "terminalBench4": 25,
+        "terminalBench4": 27,
         "deepSwe": 8
       },
       "codingIndex": null,
@@ -5459,10 +5474,10 @@
     },
     {
       "name": "Step 5 Preview",
-      "rank": 38,
+      "rank": 39,
       "benchRanks": {
         "terminalBench2": 21,
-        "terminalBench4": 38,
+        "terminalBench4": 40,
         "deepSwe": 28
       },
       "codingIndex": null,
@@ -5482,10 +5497,10 @@
     },
     {
       "name": "Step 5 Preview",
-      "rank": 38,
+      "rank": 39,
       "benchRanks": {
         "terminalBench2": 21,
-        "terminalBench4": 38,
+        "terminalBench4": 40,
         "deepSwe": 28
       },
       "codingIndex": null,
@@ -5505,10 +5520,10 @@
     },
     {
       "name": "Step 5 Preview Free",
-      "rank": 38,
+      "rank": 39,
       "benchRanks": {
         "terminalBench2": 21,
-        "terminalBench4": 38,
+        "terminalBench4": 40,
         "deepSwe": 28
       },
       "codingIndex": null,
@@ -5762,11 +5777,11 @@
       "addedOn": "2026-12-14"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-22",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-22",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-22",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-22",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-22",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-22",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-22"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-23",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-23",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-23",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-23",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-23",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-23",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-23"
 }
