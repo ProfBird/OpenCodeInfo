@@ -1,8 +1,8 @@
 {
-  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2026-12-31",
+  "source": "OpenCode Zen pricing (OpenCode model registry / Zen pricing page), retrieved 2027-01-01",
   "benchmark": "Artificial Analysis Coding Index (AA Coding Index), percentage score, snapshot 2026-08-21, from https://benchlm.ai/benchmarks/aacodingindex (mirror of https://artificialanalysis.ai/leaderboards/models)",
   "units": "USD per 1M tokens",
-  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2026-12-31",
+  "goSource": "OpenCode Go plan (https://opencode.ai/zen/go/v1/models), retrieved 2027-01-01",
   "models": [
     {
       "name": "Amazon Ergo 1.0",
@@ -69,8 +69,7 @@
       "cachedReadCost": 0,
       "context": "1M",
       "params": null,
-      "plan": "go",
-      "addedOn": "2026-12-01"
+      "plan": "go"
     },
     {
       "name": "Beam Free",
@@ -1368,9 +1367,9 @@
       "codingIndex": 69.24,
       "terminalBench2": null,
       "deepSwe": 49,
-      "inputCost": 0.75,
-      "outputCost": 3.75,
-      "cachedReadCost": 0.075,
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "cachedReadCost": 0.15,
       "plan": "zen",
       "hfUrl": "https://benchlm.ai/models/gemini-3-6-flash"
     },
@@ -1387,9 +1386,9 @@
       "swePro": null,
       "terminalBench2": null,
       "deepSwe": 49,
-      "inputCost": 0.75,
-      "outputCost": 3.75,
-      "cachedReadCost": 0.075,
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "cachedReadCost": 0.15,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/google/gemini-3.6-flash"
     },
@@ -1409,9 +1408,9 @@
       "bugHunt": 22,
       "terminalBench2": 85.8,
       "terminalBench4": 12.4,
-      "inputCost": 0.75,
-      "outputCost": 3.75,
-      "cachedReadCost": 0.075,
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "cachedReadCost": 0.15,
       "plan": "zen",
       "hfUrl": "https://benchlm.ai/models/gemini-3.7-flash",
       "deepSwe": 65.3
@@ -1434,9 +1433,9 @@
       "terminalBench2": 85.8,
       "terminalBench4": 12.4,
       "deepSwe": 65.3,
-      "inputCost": 0.75,
-      "outputCost": 3.75,
-      "cachedReadCost": 0.075,
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "cachedReadCost": 0.15,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/google/gemini-3.7-flash"
     },
@@ -1454,9 +1453,9 @@
       "bugHunt": 18,
       "terminalBench2": 89.4,
       "terminalBench4": 18.2,
-      "inputCost": 0.75,
-      "outputCost": 3.75,
-      "cachedReadCost": 0.075,
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "cachedReadCost": 0.15,
       "context": "1M",
       "params": null,
       "plan": "zen",
@@ -1482,9 +1481,9 @@
       "deepSwe": 73.8,
       "params": null,
       "context": "1M",
-      "inputCost": 0.825,
-      "outputCost": 4.125,
-      "cachedReadCost": 0.0825,
+      "inputCost": 1.65,
+      "outputCost": 8.25,
+      "cachedReadCost": 0.165,
       "plan": "openrouter",
       "hfUrl": "https://openrouter.ai/google/gemini-3.8-flash"
     },
@@ -3337,8 +3336,7 @@
       "cachedReadCost": 0.003,
       "context": "1M",
       "params": null,
-      "plan": "go",
-      "addedOn": "2026-12-01"
+      "plan": "go"
     },
     {
       "name": "Hy4 flash",
@@ -3571,7 +3569,7 @@
       "name": "Jev 1.16",
       "rank": null,
       "codingIndex": null,
-      "inputCost": 0.021,
+      "inputCost": 0.042,
       "outputCost": 0,
       "cachedReadCost": 0,
       "context": "1M",
@@ -5479,8 +5477,7 @@
       "cachedReadCost": 0.1,
       "context": "1M",
       "params": null,
-      "plan": "go",
-      "addedOn": "2026-12-01"
+      "plan": "go"
     },
     {
       "name": "Step 5 Preview",
@@ -5813,11 +5810,11 @@
       "addedOn": "2026-12-14"
     }
   ],
-  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2026-12-31",
-  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2026-12-31",
-  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-31",
-  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2026-12-31",
-  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2026-12-31",
-  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2026-12-31",
-  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2026-12-31"
+  "benchmarkPro": "SWE-bench Pro (Scale AI), via https://benchlm.ai/data/models.json, retrieved 2027-01-01",
+  "benchmarkDeepSwe": "DeepSWE (Datacurve), via https://benchlm.ai/data/models.json, retrieved 2027-01-01",
+  "benchmarkTerminal2": "Terminal-Bench 2 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2027-01-01",
+  "benchmarkTerminal4": "Terminal-Bench 4 (Laude Institute), via https://benchlm.ai/data/models.json, retrieved 2027-01-01",
+  "rankingSource": "Composite log-odds latent skill with 2-parameter Mean-Sigma equating and conservative Bayesian LCB, computed 2027-01-01",
+  "benchmarkBugHunt": "Bug Hunt Bench (Product Compass) planted bugs fixed out of 105, via https://benchlm.ai/data/models.json and https://bughunt.productcompass.pm/data/benchmark.json, retrieved 2027-01-01",
+  "benchmarkFrontierCode2": "FrontierCode 2.0 (Cognition) mergeability score, via https://benchlm.ai/data/models.json, retrieved 2027-01-01"
 }
